@@ -1,5 +1,5 @@
-* User Efficiency : Above all else, we want Level to be a quick and convenient resource for Dungeons & Dragons. The current process for leveling up is cumbersome (many bookmarks and page turnings), the problem we are solving is efficiency, so this needs to be our highest priority.
+* User Efficiency : Above all else, we want Level to be a quick and convenient resource for Dungeons & Dragons. The current process for leveling up is cumbersome (many bookmarks and page turnings). The problem we are solving is efficiency, so this needs to be our highest priority.
 
-* Learnability: As a user-friendly application, Level will be easy for users to be able to learn how to use, regardless of their skill level and familiar with the mechanics and rules of Dungeons & Dragons.
+* Learnability: As a user-friendly application, Level will be easy for users to be able to learn how to use, regardless of their skill level and familiarity with the mechanics and rules of Dungeons & Dragons.
 
 * Interoperability : As a companion app, Level must work well with the D&D Player Handbook and the standard D&D Character Sheet. It is important for newer D&D players to connect the steps they do in the app to the changes they need to make on their Character Sheets, otherwise we are no more helpful than current processes.
