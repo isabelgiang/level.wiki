@@ -28,7 +28,8 @@ The name of the application, "Level" is intended to center the overall theme of 
 
 #### Fonts
 
-## **Homepage**
+## Mock-Ups
+### **Homepage**
 
 This is the homepage, which users will see upon opening the application. Here, users can select the class of their character and the level to which they are attempting to progress by utilizing the dropdown menus (**Figure 1a, Figure 1b**). Making this choice here is important as the information needed for each level-up is varied and organized based on these two factors. 
 After selecting their 
@@ -36,7 +37,7 @@ After selecting their
 ##### Figure 1
 ![Homepage ](imgs/homepage.png)
 
-## **Step 1**
+### **Step 1**
 which rolls to generate a random number, much like a dice roll made non-digitally. 
 
 ##### Figure 2
@@ -44,13 +45,13 @@ which rolls to generate a random number, much like a dice roll made non-digitall
 #### Reference Pop-Up Window
 ##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
-## **Step 2**
+### **Step 2**
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
-## **Step 3**
+### **Step 3**
 ##### Figure 5
 ![Step 3 Page](imgs/step3.png)
-## **End**
+### **End**
 
 ##### Figure 6
 ![End Result Page](imgs/levelup.png)
