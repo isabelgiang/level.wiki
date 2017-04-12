@@ -65,9 +65,9 @@ Users interact with this feature by clicking on green text on the page - interac
 
 Users can close out of the window by clicking the "x" in the upper right corner. (**Figure 3b**) This is operating on the assumption that the users of this application have some familiarity with modern web applications and browsers, as interacting with an "x" placed in the corner of an application is modern convention. 
 
-#### Back Button
+#### Next and Back Button
 NOTE: Not shown in mock-ups
-
+As this is intended to be a reference and not an application where users store the choices that they make, users will be able to switch back and forth between the pages for all of the steps using the next and back buttons.
 
 ##### Figure 2
 ![Step 1 Page](imgs/step1.png) 
