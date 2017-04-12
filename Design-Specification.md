@@ -68,7 +68,7 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 
 
 ##### Figure 2
-![Step 1 Page](imgs/step1.png) a g
+![Step 1 Page](imgs/step1.png) 
 ##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
 ### **Step 2**
