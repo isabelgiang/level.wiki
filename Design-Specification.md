@@ -75,7 +75,7 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 #### Gaining New Abilities/Spells
 Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3 vary greatly based on class and level. Step 2 and Step 3 represent the pages where users can add new abilities/techniques or add new spells, respectively.
 
-Although each level has the possibility of having each character gain certain bonuses, abilities or spells, what is gained is dependent on the user's class, nor are these necessarily gained every level. A Wizard might have the opportunity to learn 3 spells during one level-up and gain no spells another. There is also not a consistent system for ability/spell gains (i.e, having the character gain an ability every odd level) so this is a process that must be referenced every time a level-up occurs.
+Although every character has the possibility of gaining certain bonuses, abilities or spells through leveling-up, what is gained is dependent on the user's class, nor are these necessarily gained every level. A Wizard might have the opportunity to learn 3 spells during one level-up and gain no spells another. Additionally, only certain classes can learn spells. There is also not a consistent system for ability/spell gains (i.e, having the character gain an ability every odd level) so this is a process that must be referenced every time a level-up occurs.
 
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
