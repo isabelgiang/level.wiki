@@ -73,15 +73,15 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 ![Picture of reference window](imgs/hitpoints.png)
 ### **Step 2**
 
-Due to the nature of the leveling system of Dungeons & Dragons, the 
-
+Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
+
 ### **Step 3**
 ##### Figure 5
 ![Step 3 Page](imgs/step3.png)
 ### **End**
-
+The end screen indicates to the user that the level-up process is complete. 
 ##### Figure 6
 ![End Result Page](imgs/levelup.png)
 
