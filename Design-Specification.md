@@ -18,7 +18,7 @@ Level is a web-based application that optimizes and guides users through the lev
 By being web-based with mobile compatibility, Level will be accessible to users who do not have reliable mobile phones.
 
 ### Homepage
-dfgdfgfdg ![Homepage ](img/homepage.png)
+dfgdfgfdg ![Homepage ](imgs/homepage.png)
 
 
 
