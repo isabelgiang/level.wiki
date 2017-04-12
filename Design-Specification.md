@@ -14,13 +14,16 @@ Through our design, we hope to automate the leveling up process for Dungeons & D
 ## Solution:
 ### Overview
 
-Level is a web-based application that optimizes and guides users through the leveling-up process for Dungeons and Dragons by acting as an reference that keeps all the necessary information for leveling up in one place, opposed to the conventional level-up process which requires cross-referencing multiple different resources and scanning through many different pages to find the relevant information. 
+Level is a web-based application that optimizes and guides users through the leveling-up process for Dungeons and Dragons by acting as an reference that internally stores all the necessary information for leveling up in one place, opposed to the conventional level-up process which requires cross-referencing multiple different resources and scanning through many different pages to find the relevant information. 
 By being web-based with mobile compatibility, Level will be accessible to users who do not have reliable mobile phones.
 
 ### Homepage
 
-![Homepage ](imgs/homepage.png)
+This is the homepage, which users will see upon opening the application. Here, users can select the class of their character and the level to which they are attempting to progress. Making this choice here is important as the information needed for each level-up varies based on these two factors. 
 
+
+![Homepage ](imgs/homepage.png)
+###### Figure 1
 
 
 ### Step 1
