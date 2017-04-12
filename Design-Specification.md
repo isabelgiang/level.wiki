@@ -25,8 +25,11 @@ The name of the application, "Level" is intended to center the overall theme of 
 > Updating D&D 5e Characters Made Easy
 
 #### Colors
+> Kelly Green - represents the forests and grass lands commonly associated with these fantasy adventures, as well as representing growth, which is what leveling gives to each character.
+> Grays and Whites - Pair well with the green to give a clean, simple, modern feel.
 
 #### Fonts
+> While this font was just the automatic font on Sketch design application, its simplicity with sans-serif, and modern narrow lines blended into our vision, so whether or not we change the specifics, we will probably stick to something along a similar path to this Helvetica knock-off.
 
 ## Mock-Ups
 ### **Homepage**
