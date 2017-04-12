@@ -72,6 +72,9 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 ##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
 ### **Step 2**
+
+Due to the nature of the leveling system of Dungeons & Dragons, the 
+
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
 ### **Step 3**
