@@ -65,6 +65,8 @@ Users interact with this feature by clicking on green text on the page - interac
 
 Users can close out of the window by clicking the "x" in the upper right corner. (**Figure 3b**) This is operating on the assumption that the users of this application have some familiarity with modern web applications and browsers, as interacting with an "x" placed in the corner of an application is modern convention. 
 
+#### Back Button
+NOTE: Not shown in mock-ups
 
 
 ##### Figure 2
