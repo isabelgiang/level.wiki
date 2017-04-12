@@ -38,7 +38,7 @@ While this font was just the automatic font on Sketch design application, its si
 ## Mock-Ups
 ### **Homepage**
 
-This is the homepage, which users will see upon opening the application. Regardless of the class and level selected, throughout the level-up process, the user will always iterate through the Homepage, then Step 1, Step 2, Step 3 and the End Results page, respectively. 
+This is the homepage, which users will see upon opening the application. Regardless of the class and level selected, throughout the level-up process, the user will always iterate through the Homepage, then Step 1, Step 2 and the End Results page, respectively. Whether or not the user interacts with Step 3 is dependent on the class of the user.
 
 #### Class and Level Selection 
 Users can select the class of their character and the level to which they are attempting to progress by utilizing the dropdown menus (**Figure 1a, Figure 1b**). Making this choice here is important as the information needed for each level-up is varied and organized based on these two factors. 
@@ -71,13 +71,11 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 ![Step 1 Page](imgs/step1.png) 
 ##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
-### **Step 2**
+### **Steps 2 and Steps 3**
 
-Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3
+Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3 are va
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
-
-### **Step 3**
 ##### Figure 5
 ![Step 3 Page](imgs/step3.png)
 ### **End**
