@@ -23,6 +23,7 @@ The name of the application, "Level" is intended to center the overall theme of 
 
 #### Tagline
 > Updating D&D 5e Characters Made Easy
+
 This tagline quickly summarizes the scope and the purpose of the application while being easy to remember.
 
 #### Colors
