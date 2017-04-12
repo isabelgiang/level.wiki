@@ -21,24 +21,24 @@ By being web-based with mobile compatibility, Level will be accessible to users 
 
 This is the homepage, which users will see upon opening the application. Here, users can select the class of their character and the level to which they are attempting to progress. Making this choice here is important as the information needed for each level-up varies based on these two factors. 
 
-
+##### Figure 1
 ![Homepage ](imgs/homepage.png)
-###### Figure 1
 
 
 ### Step 1
+##### Figure 2
 ![Step 1 Page](imgs/step1.png)
 #### Reference Pop-Up Window
+##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
 ### Step 2
+##### Figure 4
 ![Step 2 Page](imgs/step2.png)
 ### Step 3
+##### Figure 5
 ![Step 3 Page](imgs/step3.png)
 ### End
+
+##### Figure 6
 ![End Result Page](imgs/levelup.png)
 
-Level gives a simple, easy step by step process to level up for both beginners and experts.
-
-Beginners will love the simple walk through, with easy access to extra information and where to find all elements on the Character Sheet
-
-Experts will enjoy not having to open their Player Handbook and find and flip between 3 or more pages at the same time.
