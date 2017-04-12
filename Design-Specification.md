@@ -18,10 +18,21 @@ Level is a web-based application that optimizes and guides users through the lev
 By being web-based with mobile compatibility, Level will be accessible to users who do not have reliable mobile phones.
 
 ### Homepage
-dfgdfgfdg ![Homepage ](imgs/homepage.png)
+
+![Homepage ](imgs/homepage.png)
 
 
 
+### Step 1
+![Step 1 Page](imgs/step1.png)
+#### Reference Pop-Up Window
+![Picture of reference window](imgs/hitpoints.png)
+### Step 2
+![Step 2 Page](imgs/step2.png)
+### Step 3
+![Step 3 Page](imgs/step3.png)
+### End
+![End Result Page](imgs/levelup.png)
 
 Level gives a simple, easy step by step process to level up for both beginners and experts.
 
