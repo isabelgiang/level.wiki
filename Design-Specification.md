@@ -23,6 +23,7 @@ The name of the application, "Level" is intended to center the overall theme of 
 
 #### Tagline
 > Updating D&D 5e Characters Made Easy
+This tagline quickly summarizes the scope and the purpose of the application while being easy to remember.
 
 #### Colors
 ##### Kelly Green
@@ -57,7 +58,9 @@ At the bottom of the page, a progress bar is provided (**Figure 2b**). A green f
 
 One of the fundamental features of Level is the database of information that can be internally referenced to provide the user with definitions for different terminology or explanations of different mechanics.
 
- This is particularly useful for novice Dungeons & Dragons players to help them become more familiar with the game, but it is also useful for veteran players to quickly determine the mechanics of the many different spells and abilities that are referenced in the level-up process.
+This is particularly useful for novice Dungeons & Dragons players to help them become more familiar with the game, but it is also useful for veteran players to quickly determine the mechanics of the many different spells and abilities that are referenced in the level-up process.
+
+Users interact with this feature by clicking on green text on the page. 
 
 ##### Figure 2
 ![Step 1 Page](imgs/step1.png) a g
