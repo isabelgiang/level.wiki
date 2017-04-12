@@ -31,8 +31,12 @@ The name of the application, "Level" is intended to center the overall theme of 
 ## Mock-Ups
 ### **Homepage**
 
-This is the homepage, which users will see upon opening the application. Here, users can select the class of their character and the level to which they are attempting to progress by utilizing the dropdown menus (**Figure 1a, Figure 1b**). Making this choice here is important as the information needed for each level-up is varied and organized based on these two factors. 
-After selecting their 
+This is the homepage, which users will see upon opening the application. Regardless of the class and level selected, throughout the level-up process, the user will always iterate through the Homepage, then Step 1, Step 2, Step 3 and the End Results page, respectively. 
+
+#### Class and Level Selection 
+Users can select the class of their character and the level to which they are attempting to progress by utilizing the dropdown menus (**Figure 1a, Figure 1b**). Making this choice here is important as the information needed for each level-up is varied and organized based on these two factors. 
+ 
+After selecting their class and level-up choices, the user can click on the "Let's Go" button (**Figure 1c**), which will progress the application to the Step 1 Page.
 
 ##### Figure 1
 ![Homepage ](imgs/homepage.png)
