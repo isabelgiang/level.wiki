@@ -14,18 +14,20 @@ Through our design, we hope to automate the leveling up process for Dungeons & D
 ## Solution:
 ### **Overview**
 
-Level is a web-based application that optimizes and guides users through the leveling-up process for Dungeons and Dragons by acting as an reference that internally stores all the necessary information for leveling up in one place, opposed to the conventional level-up process which requires cross-referencing multiple different resources and scanning through many different pages to find the relevant information. 
-By being web-based with mobile compatibility, Level will be accessible to users who do not have reliable mobile phones.
+Level is a web-based application that optimizes and guides users through the leveling-up process for Dungeons and Dragons by acting as an reference that internally stores all the necessary information for leveling up in one place. This is opposed to the conventional level-up process which requires cross-referencing multiple different resources and scanning through many different pages to find the relevant information. By being web-based with mobile compatibility, Level will be accessible to users who do not have reliable mobile phones.
+This application also provides a clear step-by-step procedure on how to complete a level-up. Users are able to learn from this application not only the specific bonuses, spells and abilities that they can potentially gain from each level-up, but also what exactly these different spells and abilities do. As leveling up in Dungeons and Dragons frequently requires choosing which of these their character gains, having this information readily available can help users make these choices more quickly and efficiently as they can know immediately the gameplay implications of their choices.
 
 ### **Homepage**
 
-This is the homepage, which users will see upon opening the application. Here, users can select the class of their character and the level to which they are attempting to progress. Making this choice here is important as the information needed for each level-up varies based on these two factors. 
+This is the homepage, which users will see upon opening the application. Here, users can select the class of their character and the level to which they are attempting to progress by utilizing the dropdown menus (Figure 1a, Figure 1b). Making this choice here is important as the information needed for each level-up is varied and organized based on these two factors. 
+After selecting their 
 
 ##### Figure 1
 ![Homepage ](imgs/homepage.png)
 
-
 ### **Step 1**
+which rolls to generate a random number, much like a dice roll made non-digitally. 
+
 ##### Figure 2
 ![Step 1 Page](imgs/step1.png)
 #### Reference Pop-Up Window
