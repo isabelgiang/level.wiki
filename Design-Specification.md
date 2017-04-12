@@ -53,7 +53,7 @@ After selecting their class and level-up choices, the user can click on the "Let
 Users are prompted at this page to roll a 10-sided die to determine the number of hit points added to their character. An image of a 10-sided die is provided to assist novices who may not have familiarity with the different pieces. (**Figure 2a**) This is a step common to all level-ups that will always be completed by the player. As such, the content of this page does not change based on the prior user inputs. 
 
 #### Progress Bar
-At the bottom of the page, a progress bar is provided (**Figure 2b**). A green fill is used to indicate the level of progress that the user has made in the level-up process. This progress bar is present at the bottom of the page for all steps.
+At the bottom of the page, a progress bar is provided (**Figure 2b**). A green fill is used to indicate the level of progress that the user has made in the level-up process. This progress bar is present at the bottom of the page for all steps. The progress bar is also intended to evoke or mimic an progress bar that tracks the accumulation of experience points, which is a common gaming mechanic.
 
 #### Reference Pop-Up Window
 
@@ -83,7 +83,7 @@ Although every character has the possibility of gaining certain bonuses, abiliti
 ##### Figure 5
 ![Step 3 Page](imgs/step3.png)
 ### **End**
-The end screen indicates to the user that the level-up process is complete. 
+The end screen indicates to the user that the level-up process is complete. Users can cycle back to the homepage by interacting with the "Level Up" button at the bottom of the page. (**Figure 6a**) 
 ##### Figure 6
 ![End Result Page](imgs/levelup.png)
 
