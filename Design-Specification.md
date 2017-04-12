@@ -61,7 +61,7 @@ One of the fundamental features of Level is the database of information that can
 
 This is particularly useful for novice Dungeons & Dragons players to help them become more familiar with the game, but it is also useful for veteran players to quickly determine the mechanics of the many different spells and abilities that are referenced in the level-up process.
 
-Users interact with this feature by clicking on green text on the page - interactive text is visually encoded through green for the application. (**Figure 2d**) An example of the feature in use is shown through **Figure 3**, which provides an explanation of hitpoints and its context in the leveling up process. (**Figure 3a, 3c**) 
+Users interact with this feature by clicking on green text on the page - interactive text is visually encoded through green for the application. (**Figure 2d**) An example of the feature in use is shown through **Figure 3**, which provides an explanation of hitpoints, where it is recorded on the Dungeons & Dragons character sheets, and its context in the leveling up process. (**Figure 3a, 3c, 3d**) 
 
 Users can close out of the window by clicking the "x" in the upper right corner. (**Figure 3b**) This is operating on the assumption that the users of this application have some familiarity with modern web applications and browsers, as interacting with an "x" placed in the corner of an application is modern convention. 
 
