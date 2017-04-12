@@ -38,7 +38,7 @@ While this font was just the automatic font on Sketch design application, its si
 ## Mock-Ups
 ### **Homepage**
 
-This is the homepage, which users will see upon opening the application. Regardless of the class and level selected, throughout the level-up process, the user will always iterate through the Homepage, then Step 1, Step 2 and the End Results page, respectively. Whether or not the user interacts with Step 3 is dependent on the class of the user.
+This is the homepage, which users will see upon opening the application. Regardless of the class and level selected, throughout the level-up process, the user will always iterate through the Homepage, then Step 1, and the End Results page, respectively. Whether or not the user interacts with Step 2 or Step 3 is dependent on the class and level of the user.
 
 #### Class and Level Selection 
 Users can select the class of their character and the level to which they are attempting to progress by utilizing the dropdown menus (**Figure 1a, Figure 1b**). Making this choice here is important as the information needed for each level-up is varied and organized based on these two factors. 
@@ -73,7 +73,10 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 ![Picture of reference window](imgs/hitpoints.png)
 ### **Steps 2 and Steps 3**
 
-Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3 are va
+Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3 vary greatly based on class and level. Although each level has the possibility of having each character gain certain bonuses, abilities or spells, what is gained is dependent on the user's class, nor are these necessarily gained every level. A Wizard might have the opportunity to learn 3 spells during one level-up and gain no spells another. 
+
+2nd- add new abilities/techniques 
+3rd- add new spells
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
 ##### Figure 5
