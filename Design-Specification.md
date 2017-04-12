@@ -42,7 +42,13 @@ After selecting their class and level-up choices, the user can click on the "Let
 ![Homepage ](imgs/homepage.png)
 
 ### **Step 1**
-which rolls to generate a random number, much like a dice roll made non-digitally. 
+#### Increase Hit Points 
+Users are prompted at this page to roll a 10-sided die to determine the number of hit points added to their character. An image of a 10-sided die is provided to assist novices who may not have familiarity with the different pieces. (**Figure 2a**) This is a step common to all level-ups that will always be completed by the player. As such, the content of this page does not change based on the prior user inputs. 
+
+#### Progress Bar
+At the bottom of the page, a progress bar is provided (**Figure 2b**). A green fill is used to indicate the level of progress that the user has made in the level-up process. This progress bar is present at the bottom of the page for all steps.
+
+
 
 ##### Figure 2
 ![Step 1 Page](imgs/step1.png)
