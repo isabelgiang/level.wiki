@@ -76,7 +76,7 @@ As this is intended to be a reference and not an application where users store t
 ![Picture of reference window](imgs/hitpoints.png)
 ### Steps N
 
-Due to the nature of the leveling system of Dungeons & Dragons, the content and number of Steps after Step 1 vary greatly based on class and level. These Steps generally represent where users gain new spells, abilities or bonuses on the level-up process. 
+Due to the nature of the leveling system of Dungeons & Dragons, **the content and number of Steps after Step 1 vary greatly based on class and level**. These Steps generally represent where users gain new spells, abilities or bonuses on the level-up process. 
 
 The spells and abilities, and the number of spells and abilities that a user is able to learn are restricted by the users’ class and level. For example, only magic-using classes can learn spells. The Action Surge ability, as another example. can only be learned by Rangers and Warriors.  Although Wizards can learn spells on leveling-up, a Wizard will only learn two spells at Level 2. 
 
