@@ -67,6 +67,7 @@ Users can close out of the window by clicking the "x" in the upper right corner.
 
 #### Next and Back Button
 NOTE: Not shown in mock-ups
+
 As this is intended to be a reference and not an application where users store the choices that they make, users will be able to switch back and forth between the pages for all of the steps using the next and back buttons.
 
 ##### Figure 2
@@ -78,6 +79,14 @@ As this is intended to be a reference and not an application where users store t
 Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3 vary greatly based on class and level. Step 2 and Step 3 represent the pages where users can add new abilities/techniques or add new spells, respectively. Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders. (**Figure 4b**) Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. (**Figure 4a**) Bonuses are indicated to the user through displayed descriptions (**Figure 5a**) and users can select which abilities and spells they want their characters to gain through interactive radio buttons (**Figure 4c, Figure 5b**)
 
 Although every character has the possibility of gaining certain bonuses, abilities or spells through leveling-up, what is gained is dependent on the user's class, nor are these necessarily gained every level. A Wizard might have the opportunity to learn 3 spells during one level-up and gain no spells another. Additionally, only certain classes can learn spells. There is also not a consistent system for ability/spell gains (i.e, having the character gain an ability every odd level) so this is a process that must be referenced every time a level-up occurs. Whether or not particular Steps are applicable to a user’s level-up process and what the content they interact with will be must be dynamically retrieved for each level-up for these reasons.
+
+##### Spell/Ability Library Reference
+
+From here, users will be able to view the possible choices the
+
+
+(NOTE: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something). 
+
 
 
 ##### Figure 4
