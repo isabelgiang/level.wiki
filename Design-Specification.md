@@ -74,11 +74,16 @@ As this is intended to be a reference and not an application where users store t
 ![Step 1 Page](imgs/step1.png) 
 ##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
-Steps N
+### Steps N
+
 Due to the nature of the leveling system of Dungeons & Dragons, the content and number of Steps after Step 1 vary greatly based on class and level. These Steps generally represent where users gain new spells, abilities or bonuses on the level-up process. 
+
 The spells and abilities, and the number of spells and abilities that a user is able to learn are restricted by the users’ class and level. For example, only magic-using classes can learn spells. The Action Surge ability, as another example. can only be learned by Rangers and Warriors.  Although Wizards can learn spells on leveling-up, a Wizard will only learn two spells at Level 2. 
+
 Whether a user will have the opportunity to gain these spells, abilities and bonuses is dependent on the level in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  
+
 The purpose of the Steps is to inform the user about whether or not they learn abilities or spells at their current level, what the available abilities and spells are for their level, whether they or not they gain bonuses, and for whether or not those are gained for Attributes, Ability Scores, Proficiency or something specialized for the class. 
+
 In the context of the level-up process for the class Ranger for Level 2, only 2 additional Steps are necessary. However, this will change for other classes depending on the changes required on a case-by-case basis.
 
 
