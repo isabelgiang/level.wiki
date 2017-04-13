@@ -74,15 +74,12 @@ As this is intended to be a reference and not an application where users store t
 ![Step 1 Page](imgs/step1.png) 
 ##### Figure 3
 ![Picture of reference window](imgs/hitpoints.png)
-### **Steps 2 and Steps 3**
-#### Gaining New Abilities/Spells
-Due to the nature of the leveling system of Dungeons & Dragons, the content of Step 2 and Step 3 vary greatly based on class and level. Step 2 and Step 3 represent the pages where users can add new abilities/techniques or add new spells, respectively. Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders. (**Figure 4b**) Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. (**Figure 4a**) Bonuses are indicated to the user through displayed descriptions (**Figure 5a**) and users can select which abilities and spells they want their characters to gain through interactive radio buttons (**Figure 4c, Figure 5b**)
-
-Although every character has the possibility of gaining certain bonuses, abilities or spells through leveling-up, what is gained is dependent on the user's class, nor are these necessarily gained every level. A Wizard might have the opportunity to learn 3 spells during one level-up and gain no spells another. Additionally, only certain classes can learn spells. There is also not a consistent system for ability/spell gains (i.e, having the character gain an ability every odd level) so this is a process that must be referenced every time a level-up occurs. Whether or not particular Steps are applicable to a user’s level-up process and what the content they interact with will be must be dynamically retrieved for each level-up for these reasons.
-
-##### Spell/Ability Library Reference
-
-From here, users will be able to view the possible choices the
+Steps N
+Due to the nature of the leveling system of Dungeons & Dragons, the content and number of Steps after Step 1 vary greatly based on class and level. These Steps generally represent where users gain new spells, abilities or bonuses on the level-up process. 
+The spells and abilities, and the number of spells and abilities that a user is able to learn are restricted by the users’ class and level. For example, only magic-using classes can learn spells. The Action Surge ability, as another example. can only be learned by Rangers and Warriors.  Although Wizards can learn spells on leveling-up, a Wizard will only learn two spells at Level 2. 
+Whether a user will have the opportunity to gain these spells, abilities and bonuses is dependent on the level in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  
+The purpose of the Steps is to inform the user about whether or not they learn abilities or spells at their current level, what the available abilities and spells are for their level, whether they or not they gain bonuses, and for whether or not those are gained for Attributes, Ability Scores, Proficiency or something specialized for the class. 
+In the context of the level-up process for the class Ranger for Level 2, only 2 additional Steps are necessary. However, this will change for other classes depending on the changes required on a case-by-case basis.
 
 
 (NOTE: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something). 
