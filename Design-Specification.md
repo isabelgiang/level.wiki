@@ -80,7 +80,7 @@ Due to the nature of the leveling system of Dungeons & Dragons, **the content an
 
 The spells and abilities, and the number of spells and abilities that a user is able to learn are restricted by the users’ class and level. For example, only magic-using classes can learn spells. The Action Surge ability, as another example. can only be learned by Rangers and Warriors.  Although Wizards can learn spells on leveling-up, a Wizard will only learn two spells at Level 2. 
 
-Whether a user will have the opportunity to gain these spells, abilities and bonuses is dependent on the level in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  
+Whether a user will have the opportunity to gain these spells, abilities and bonuses is dependent on the level in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  Wizards only gain new spells every 2 levels.
 
 The purpose of the Steps is to inform the user about whether or not they learn abilities or spells at their current level, what the available abilities and spells are for their level, whether they or not they gain bonuses, and for whether or not those are gained for Attributes, Ability Scores, Proficiency or something specialized for the class. 
 
