@@ -82,7 +82,7 @@ The purpose of the Steps is to inform the user about whether or not they learn a
 
 In the context of the level-up process for the class Ranger for Level 2, only 2 additional Steps are necessary. However, this will change for other classes depending on the changes required on a case-by-case basis. 
 
-Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. **(Figure 4a)** 
+Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. **(Figure 4b)** 
 
 #### Proficiency/Attribute Bonus Reference
 Bonuses are indicated and listed to the user through displayed descriptions. **(Figure 5a)** This reference includes descriptions of the effects of the bonuses, and explanations of the Attributes or other class-specific characteristics they may affect to help users make their decisions if relevant.
@@ -97,7 +97,7 @@ Whether a user will have the opportunity to gain spells, abilities and bonuses i
 **NOTE**: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something)
 
 #### Subheaders 
-Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders for the relevant Steps that contain information on spells, techniques or abilities. **(Figure 4b)** 
+Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders for the relevant Steps that contain information on spells, techniques or abilities. **(Figure 4a)** 
 
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
