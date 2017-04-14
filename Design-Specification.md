@@ -82,7 +82,7 @@ The purpose of the Steps is to inform the user about whether or not they learn a
 
 In the context of the level-up process for the class Ranger for Level 2, only 2 additional Steps are necessary. However, this will change for other classes depending on the changes required on a case-by-case basis. 
 
-
+Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. **(Figure 4a)** 
 
 #### Proficiency/Attribute Bonus Reference
 Bonuses are indicated to the user through displayed descriptions. **(Figure 5a)**
@@ -92,18 +92,12 @@ Users can view which abilities and spells are available for their characters, an
 
 The spells and abilities, and the number of spells and abilities that a user is able to learn are restricted by the users’ class and level. For example, only magic-using classes can learn spells. The Action Surge ability, as another example. can only be learned by Rangers and Warriors.  Although Wizards can learn spells on leveling-up, a Wizard will only learn two spells at Level 2. 
 
-##### Subheaders 
-Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders for the relevant Steps that contain information on spells, techniques or abilities. **(Figure 4b)** 
-
 Whether a user will have the opportunity to gain spells, abilities and bonuses is dependent on the level and class in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  Wizards only gain new spells every 2 levels.
-
 
 (NOTE: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something)
 
-Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. (Figure 4a) 
-
-
-
+#### Subheaders 
+Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders for the relevant Steps that contain information on spells, techniques or abilities. **(Figure 4b)** 
 
 ##### Figure 4
 ![Step 2 Page](imgs/step2.png)
