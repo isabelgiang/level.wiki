@@ -85,7 +85,7 @@ In the context of the level-up process for the class Ranger for Level 2, only 2 
 Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. **(Figure 4a)** 
 
 #### Proficiency/Attribute Bonus Reference
-Bonuses are indicated to the user through displayed descriptions. **(Figure 5a)**
+Bonuses are indicated and listed to the user through displayed descriptions. **(Figure 5a)** This reference includes descriptions of the effects of the bonuses, and explanations of the Attributes or other class-specific characteristics they may affect to help users make their decisions if relevant.
 
 #### Spell/Ability Library Reference
 Users can view which abilities and spells are available for their characters, and see what the impact and effects of those spells and abilities are. **(Figure 4c, Figure 5b)**
