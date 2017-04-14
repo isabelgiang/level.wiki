@@ -84,10 +84,18 @@ Whether a user will have the opportunity to gain these spells, abilities and bon
 
 The purpose of the Steps is to inform the user about whether or not they learn abilities or spells at their current level, what the available abilities and spells are for their level, whether they or not they gain bonuses, and for whether or not those are gained for Attributes, Ability Scores, Proficiency or something specialized for the class. 
 
-In the context of the level-up process for the class Ranger for Level 2, only 2 additional Steps are necessary. However, this will change for other classes depending on the changes required on a case-by-case basis.
+In the context of the level-up process for the class Ranger for Level 2, only 2 additional Steps are necessary. However, this will change for other classes depending on the changes required on a case-by-case basis. 
 
+Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders. (Figure 4b) Users can remember which class and which level was originally selected through the header at the top of the pages for these steps to facilitate better recording of the changes that occur through level-ups. (Figure 4a) 
 
-(NOTE: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something). 
+### Proficiency/Attribute Bonus Reference
+Bonuses are indicated to the user through displayed descriptions. (Figure 5a)
+
+### Spell/Ability Library Reference
+Users can view which abilities and spells are available for their characters, and see what the impact and effects of those spells and abilities are. (Figure 4c, Figure 5b)
+
+(NOTE: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something)
+
 
 
 
