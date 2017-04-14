@@ -94,6 +94,8 @@ The spells and abilities, and the number of spells and abilities that a user is 
 
 Whether a user will have the opportunity to gain spells, abilities and bonuses is dependent on the level and class in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  Wizards only gain new spells every 2 levels.
 
+Overall, the Steps for abilities and spells will only be displayed **if these conditions are met for the level and class in question.** 
+
 **NOTE**: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something)
 
 #### Subheaders 
