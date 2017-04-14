@@ -66,7 +66,7 @@ Users interact with this feature by clicking on green text on the page - interac
 Users can close out of the window by clicking the "x" in the upper right corner. (**Figure 3b**) This is operating on the assumption that the users of this application have some familiarity with modern web applications and browsers, as interacting with an "x" placed in the corner of an application is modern convention. 
 
 #### Next and Back Button
-NOTE: Not shown in mock-ups
+**NOTE**: Not shown in mock-ups
 
 As this is intended to be a reference and not an application where users store the choices that they make, users will be able to switch back and forth between the pages for all of the steps using the next and back buttons.
 
@@ -94,7 +94,7 @@ The spells and abilities, and the number of spells and abilities that a user is 
 
 Whether a user will have the opportunity to gain spells, abilities and bonuses is dependent on the level and class in question – new spells or ability will not necessarily be gained every level, nor will the increases to Attributes, Ability Scores or Proficiency be necessarily the same. For example, the Action Surge ability – although all Rangers can learn this ability, it is not available to learn until Level 3.  Wizards only gain new spells every 2 levels.
 
-(NOTE: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something)
+**NOTE**: Although radio buttons are shown in mock-ups at this time, in finalized versions of our interface, we would use bullets or another form of list formatting that does not imply that the user must choose something)
 
 #### Subheaders 
 Whether or not the character is gaining new spells/techniques/abilities or other characteristics is indicated through subheaders for the relevant Steps that contain information on spells, techniques or abilities. **(Figure 4b)** 
