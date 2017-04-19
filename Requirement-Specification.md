@@ -1,9 +1,10 @@
-# [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
-
+# General Requirements
 * Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
+* Users must have a clear idea of the purpose and scope of Level - particularly that it does not support accounts or character data storage
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
 * Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
 
+# [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query  
 * Users must be able to deselect the class for their search query
