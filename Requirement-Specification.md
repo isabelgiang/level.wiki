@@ -1,10 +1,10 @@
 ## General Requirements
-* Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
+* Users cannot make accounts, and their data will not be recorded or stored
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
-* Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
+* Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable steps, already separated in the book (D&D Player’s Handbook 5th Edition)
 
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
-* Users must be able to determine a clear idea of the purpose and scope of Level - particularly that it does not support accounts or character data storage.
+* Users must be able to determine the purpose and scope of Level - particularly that it does not support accounts or character data storage.
 * Users must be able to easily determine and distinguish where and how Level and Class queries are made.
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query from a drop-down menu.
@@ -67,8 +67,8 @@
 ## Simple Increases 
 
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
- * User's must be provided with correct, simple Hit Die instructions that give a clear indication of what they must to do calculate Hit Points for their character
- * (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier)
+ * User's must be provided with correct, simple Hit Die instructions that give a clear indication of what they must to do calculate Hit Points for their character 
+   (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier)
  * Users must be see a visual representation of the correct dice type for their character class 
    (Fighter: illustration of a 10-sided dice)
 
@@ -94,7 +94,7 @@
 
 
 ## Magic
- * If a character is gaining magic, or spellcasting, there must be a prominent region which shows their Spell Save Difficulty Class and their Spell Attack Modifier, with lots of Jargon Keywords
+ * If a character is gaining the magic of spellcasting for the first time, there must be a prominent region which shows their Spell Save Difficulty Class and their Spell Attack Modifier, with lots of Jargon Keywords
  * Users must be informed as to which spell slots they have just gained, and have the ability to see what their total spell slots are.
  * User's must be informed as to how many spells they are able to learn
  * If the user’s character has the feature to replace existing spell, they must be prompted that they have that option.
