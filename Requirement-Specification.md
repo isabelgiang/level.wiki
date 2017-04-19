@@ -19,6 +19,12 @@
 * Users must only be able to navigate to the a new page if both class and level have been selected  
 
 # [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
+* All D&D and Gaming ‘Jargon Keywords’ - in other words, a concept, phrase or word that has a particular meaning or function within the Dungeons & Dragons universe that requires additional contextual information for novices or beginners - must have bold, green font to indicate that it is jargon and be clickable
+* Clicking on jargon words must bring another section to view.
+* This view must accurately explain the concept of the jargon word in question
+* This view must explicitly show where the user should look on their own character sheet to understand the jargon word in the context of their character sheet
+* This view must be able to close the Reference Pop-Up Window easily, after which they are back on the screen where they clicked on the green word.
+
 
 # [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1)
 
@@ -27,16 +33,16 @@
 ### Organization
 
 * Steps must be ordered as follows:
-  * [Simple Increases]()
-    * [Increase Hit Points]()
-    * Increase [Proficiency]() (when applicable)
-    * [Class Specific]() (when applicable [Barbarian, Monk, Rogue, Sorcerer])
-  * [Features]()
+  * [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases)
+    * [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)
+    * Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable)
+    * [Class Specific](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#class-specific-increases) (when applicable [Barbarian, Monk, Rogue, Sorcerer])
+  * [Features](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#features)
     * Action Features (when applicable)
     * Enhance Features (when applicable)
     * Shape Features (when applicable)
     * Update Features (when applicable)
-  * [Magic]()
+  * [Magic](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#magic)
     * Increase Spell Slots (when applicable)
     * Learn Spells, Cantrips, Incantations (when applicable)
 
