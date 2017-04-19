@@ -4,17 +4,17 @@
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
 * Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
 
-## [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
+### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query  
 * Users must be able to deselect the class for their search query
 * Available classes must be sorted in increasing alphabetical order
 
-## [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
+### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the level for their search query 
 * Users must be able to deselect the level for their search query
 * Levels must be sorted in ascending order
 
-## Search Start
+### Search Start
 * Users must be able to begin the level-up process in some way
 * Users must only be able to navigate to the a new page if both class and level have been selected  
 
@@ -58,7 +58,7 @@
  * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
    * There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level.
 
-## Simple Increases 
+# Simple Increases 
 
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
  * User's must be provided with correct, simple Hit Die instructions
@@ -75,7 +75,7 @@
  * Rogues must be provided with a specific Step to increase Sneak Attack at Levels specified by the rules
  * Sorcerers must be provided with a specific Step to increase Sorcery Points at Levels specified by the rules
 
-## Features
+# Features
 * Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes.
 * Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level.
 * For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9)
@@ -87,7 +87,7 @@
  * If Feature choices are long (too many and/or too lengthy to fit comfortably on a mobile web page), choices must be labeled, included description must be removed entirely, then be expandable in a Reference Pop-Up Window for full detail.
 
 
-## Magic
+# Magic
  * If a character is gaining magic, or spellcasting, there must be a prominent region which shows their Spell Save Difficulty Class and their Spell Attack Modifier, with lots of Jargon Keywords
  * Users must be informed as to which spell slots they have just gained, and have the ability to see what their total spell slots are.
  * User's must be informed as to how many spells they are able to learn
