@@ -1,6 +1,5 @@
 # General Requirements
 * Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
-
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
 * Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
 
@@ -8,9 +7,9 @@
 * Users must be able to determine a clear idea of the purpose and scope of Level - particularly that it does not support accounts or character data storage
 * Users must be able to determine and distinguish where and how Level and Class queries are made 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the class for their search query  
-* Users must be able to deselect the class for their search query
-* Available classes must be sorted in increasing alphabetical order
+* Users must be able to find and select the class for their search query.
+* Users must be able to deselect the class for their search query.
+* Available classes must be sorted in increasing alphabetical order.
 
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the level for their search query 
@@ -36,7 +35,7 @@
 
 ### Organization
 
-* Steps must be ordered as follows:
+* Steps must follow a particular format and be ordered as follows: 
   * [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases)
     * [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)
     * Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable)
@@ -65,13 +64,13 @@
 # Simple Increases 
 
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
- * User's must be provided with correct, simple Hit Die instructions
+ * User's must be provided with correct, simple Hit Die instructions that give a clear indication of what they must to do calculate Hit Points for their character
  * (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier)
  * Users must be see a visual representation of the correct dice type for their character class 
    (Fighter: illustration of a 10-sided dice)
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
- * Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17
+ * At the relevant levels, users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17
 
 ### Class Specific Increases
  * Barbarians must be provided with a specific Step to increase Rage and/or Rage Damage at Levels specified by the rules
@@ -84,7 +83,7 @@
 * Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level.
 * For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9)
 ### Organization
- * Each Feature must have its own Step.
+ * Each Feature must have its own Step, which must be indicated by page separation. 
  * If a Feature has functions that are separate (in the sense that their functionality is not related to each other), this separation will be visually indicated by breaking up the container that hods the feature into multiple Steps.
 ### Formatting 
  * If a Feature includes displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must indicate their choices on Level's interface
@@ -100,12 +99,11 @@
  * Spells must be expandable to show detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook
  * Once expanded to the Spell page, users must be able to return to the previous Step page with a back button.
 ### Organization
- * Spells must be sorted by their spell level
- * Under spell level, spells must be in alphabetical order
+ * Spells must be sorted ascending by their spell level, then by alphabetical order, with the spell level sort taking precedence 
 
 
 
 # [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
-* Users must be given a visual indication that level-up is complete (“Congratulations! You are now a Level 5 Wizard”)
+* Users must be given a visual indication that level-up is complete, and that they have been provided with all of the information necessary to complete a level-up (“Congratulations! You are now a Level 5 Wizard”)
 * Users must be able to return to the previous Step page with a back button
-* Users must be able to iterate through the Level process again if desired, via a button on the bottom
+* Users must be able to return to the Home Page to iterate through the Level-Up process again, if desired
