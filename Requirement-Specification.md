@@ -1,9 +1,9 @@
-# General Requirements
+## General Requirements
 * Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
 * Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
 
-# [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
+## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 * Users must be able to determine a clear idea of the purpose and scope of Level - particularly that it does not support accounts or character data storage
 * Users must be able to determine and distinguish where and how Level and Class queries are made 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
@@ -21,7 +21,7 @@
 * Users must be able to determine how to begin the level-up process
 * Users must only be able to navigate to the a new page if both class and level have been selected  
 
-# [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
+## [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
 * Users must have a clear understanding of what the different components (container providing information; reference to character sheet) of the reference pop-up window are 
 * All D&D and Gaming ‘Jargon Keywords’ - in other words, a concept, phrase or word that has a particular meaning or function within the Dungeons & Dragons universe that requires additional contextual information for novices or beginners - must have bold, green font to indicate that it is jargon and be clickable
 * Clicking on jargon words must bring open the reference pop-up window.
@@ -31,7 +31,7 @@
 
 
 
-# [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
+## [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
 
 ### Organization
 
@@ -61,7 +61,7 @@
  * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
    * There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level.
 
-# Simple Increases 
+## Simple Increases 
 
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
  * User's must be provided with correct, simple Hit Die instructions that give a clear indication of what they must to do calculate Hit Points for their character
@@ -78,7 +78,7 @@
  * Rogues must be provided with a specific Step to increase Sneak Attack at Levels specified by the rules
  * Sorcerers must be provided with a specific Step to increase Sorcery Points at Levels specified by the rules
 
-# Features
+## Features
 * Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes.
 * Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level.
 * For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9)
@@ -90,7 +90,7 @@
  * If Feature choices are long (too many and/or too lengthy to fit comfortably on a mobile web page), choices must be labeled, included description must be removed entirely, then be expandable in a Reference Pop-Up Window for full detail.
 
 
-# Magic
+## Magic
  * If a character is gaining magic, or spellcasting, there must be a prominent region which shows their Spell Save Difficulty Class and their Spell Attack Modifier, with lots of Jargon Keywords
  * Users must be informed as to which spell slots they have just gained, and have the ability to see what their total spell slots are.
  * User's must be informed as to how many spells they are able to learn
@@ -103,7 +103,7 @@
 
 
 
-# [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
+## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 * Users must be given a visual indication that level-up is complete, and that they have been provided with all of the information necessary to complete a level-up (“Congratulations! You are now a Level 5 Wizard”)
 * Users must be able to return to the previous Step page with a back button
 * Users must be able to return to the Home Page to iterate through the Level-Up process again, if desired
