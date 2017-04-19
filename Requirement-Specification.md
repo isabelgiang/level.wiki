@@ -27,9 +27,8 @@
 * This view must be able to close the Reference Pop-Up Window easily, after which they are back on the screen where they clicked on the green word.
 
 
-# [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1)
 
-## Step Overview
+# [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
 
 ### Organization
 
