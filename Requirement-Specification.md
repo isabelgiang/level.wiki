@@ -18,18 +18,18 @@
 ### [Organization]
 
 * Steps must be ordered as follows:
-** Simple Increases
-** Increase Hit Points
-** Increase Proficiency ( when applicable )
-** Class Specific ( when applicable [Barbarian, Monk, Rogue, Sorcerer] )
-* Features
-** Action Features ( when applicable )
-** Enhance Features ( when applicable )
-** Shape Features ( when applicable )
-** Update Features ( when applicable )
-* Magic
-** Increase Spell Slots ( when applicable )
-** Learn Spells, Cantrips, Incantations ( when applicable )
+  * Simple Increases
+    * Increase Hit Points
+    * Increase Proficiency ( when applicable )
+    * Class Specific ( when applicable [Barbarian, Monk, Rogue, Sorcerer] )
+  * Features
+    * Action Features ( when applicable )
+    * Enhance Features ( when applicable )
+    * Shape Features ( when applicable )
+    * Update Features ( when applicable )
+  * Magic
+    * Increase Spell Slots ( when applicable )
+    * Learn Spells, Cantrips, Incantations ( when applicable )
 
 ### [Design]
 
