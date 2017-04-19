@@ -7,17 +7,18 @@
 * Users must be able to determine the purpose and scope of Level - particularly that it does not support accounts or character data storage.
 * Users must be able to easily determine and distinguish where and how Level and Class queries are made.
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the class for their search query from a drop-down menu.
-* Users must be able to deselect the class for their search query from a drop-down menu.
+* Users must be able to click anywhere on the input form in order to be able to provide input (ex: text box, drop-down menu) 
+* Users must be able to find and select the class for their search query.
+* Users must be able to deselect the class for their search query.
 * Available classes must be sorted in increasing alphabetical order.
-* The default state of the drop-down menu will select "Barbarian" - the first of the Dungeons & Dragons classes in alphabetical order - as a placeholder.
+* The default state of the interface will select "Barbarian" - the first of the Dungeons & Dragons classes in alphabetical order - as a placeholder.
 
 
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the level for their search query from a drop-down menu. 
-* Users must be able to deselect the level for their search query from a drop-down menu.
+* Users must be able to find and select the level for their search query.
+* Users must be able to deselect the level for their search query.
 * Levels must be sorted in ascending order. 
-* The default state of the drop-down menu will select "Level 1" as a placeholder.
+* The default state of the interface will select "Level 1" as a placeholder.
 
 ### Search Start
 * Users must have a way to choose when to begin the level-up process
@@ -63,6 +64,8 @@
    * Upon clicking the back button, users must be taken to the previous step, unless this step is the first (Step 4 to Step 3 / Step 1 to Homepage)
  * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
    * There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level.
+   * User must be able to make a reasonable estimate of where they are in the level-up process from the filled progress in the progress bar. 
+
 
 ## Simple Increases 
 
@@ -74,12 +77,14 @@
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
  * At the relevant levels, users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17
+ * Users must be able to determine which attributes the proficiency bonus applies to, which is variable depending on class.
 
 ### Class Specific Increases
- * Barbarians must be provided with a specific Step to increase Rage and/or Rage Damage at Levels specified by the rules
- * Monks must be provided with specific Steps to increase Martial Arts, Ki Points, and Unarmored Movement at Levels specified by the rules
- * Rogues must be provided with a specific Step to increase Sneak Attack at Levels specified by the rules
- * Sorcerers must be provided with a specific Step to increase Sorcery Points at Levels specified by the rules
+ * Users must be able to utilize Level for Dungeons & Dragons 5th Edition classes with specialized features that require a unique implementation.
+ * Barbarians must be provided with a specific Step to increase Rage and/or Rage Damage at Levels specified by the rules.
+ * Monks must be provided with specific Steps to increase Martial Arts, Ki Points, and Unarmored Movement at Levels specified by the rules.
+ * Rogues must be provided with a specific Step to increase Sneak Attack at Levels specified by the rules.
+ * Sorcerers must be provided with a specific Step to increase Sorcery Points at Levels specified by the rules.
 
 ## Features
 * Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes.
@@ -109,4 +114,4 @@
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 * Users must be given a visual indication that level-up is complete, and that they have been provided with all of the information necessary to complete a level-up (“Congratulations! You are now a Level 5 Wizard”)
 * Users must be able to return to the previous Step page with a back button
-* Users must be able to return to the Home Page to iterate through the Level-Up process again, if desired
+* Users must be able to return to the Home Page to iterate through the Level-Up process again, if desired 
