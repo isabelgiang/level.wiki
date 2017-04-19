@@ -1,10 +1,12 @@
 # General Requirements
 * Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
-* Users must have a clear idea of the purpose and scope of Level - particularly that it does not support accounts or character data storage
+
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
 * Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
 
 # [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
+* Users must be able to determine a clear idea of the purpose and scope of Level - particularly that it does not support accounts or character data storage
+* Users must be able to determine and distinguish where and how Level and Class queries are made 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query  
 * Users must be able to deselect the class for their search query
@@ -16,15 +18,17 @@
 * Levels must be sorted in ascending order
 
 ### Search Start
-* Users must be able to begin the level-up process in some way
+* Users must have a way to choose when to begin the level-up process
+* Users must be able to determine how to begin the level-up process
 * Users must only be able to navigate to the a new page if both class and level have been selected  
 
 # [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
+* Users must have a clear understanding of what the different components (container providing information; reference to character sheet) of the reference pop-up window are 
 * All D&D and Gaming ‘Jargon Keywords’ - in other words, a concept, phrase or word that has a particular meaning or function within the Dungeons & Dragons universe that requires additional contextual information for novices or beginners - must have bold, green font to indicate that it is jargon and be clickable
-* Clicking on jargon words must bring another section to view.
-* This view must accurately explain the concept of the jargon word in question
-* This view must explicitly show where the user should look on their own character sheet to understand the jargon word in the context of their character sheet
-* This view must be able to close the Reference Pop-Up Window easily, after which they are back on the screen where they clicked on the green word.
+* Clicking on jargon words must bring open the reference pop-up window.
+* This window must accurately explain the concept of the jargon word in question
+* This window must explicitly show where the user should look on their own character sheet to understand the jargon word in the context of their character sheet through some kind of visual indication that is easily understandable by the reader.
+* This window must be able to close the Reference Pop-Up Window easily, after which they are returned to the screen from which they originated - where they clicked on the green word, without any changes to their progression through the app, the Level and Class choices that they made, or any other changes that would otherwise modify the displayed information in a way that does not reflect desired behavior.
 
 
 
