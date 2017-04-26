@@ -80,7 +80,7 @@ Stores the ...
 ### Functionality 
 | Name | Description |
 | --- | --- |
-| Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
+| Takes the user's current location and gets their current location's city and state. | User's current location's city and state are inputted into the search bar when this button is clicked. |
 
 | Inputs | Outputs |
 | --- | --- |
