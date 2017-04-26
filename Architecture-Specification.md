@@ -111,7 +111,7 @@ Stores all relevant information (title, explanation of Step, choices) for a spec
 | getTitle() | none | `string` | Returns `string` representing title of current Step, which represents a unique identifier for each Step. |
 | getExplanation() | none | `string` | Returns `string` representing explanation of current Step. |
 | getChoiceList() | none | `Array<Array<string>` | Only implemented if relevant. (i.e, if Step is a Feature that has choices). Returns an `Array<Array<string>` of choices that the user can make for their character for the specific Step. |
-| getSpellSlots() | none | `Array<string>` Only implemented if relevant. (i.e, if Step's title is "Increase Spell Slots" or "Learn New Spells & Cantrips". ) Returns an `Array<string>` of spell slots that correspond with `StepDescription`'s stored `stepClass` and `stepLevel`.  
+| getSpellSlots() | none |  `Array<string>` | Only implemented if relevant. (i.e, if Step's title is "Increase Spell Slots" or "Learn New Spells & Cantrips". ) Returns an `Array<string>` of spell slots that correspond with `StepDescription`'s stored `stepClass` and `stepLevel`.  |
 | getSpellNames() | none | `Array<Array<string` | Only implemented if relevant. (i.e, if Step's title is "Learn New Spells & Cantrips".) Returns an `Array<string>` of spells that are mapped to all available Dungeons & Dragons levels. |
 
 ### Connections
