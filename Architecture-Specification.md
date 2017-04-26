@@ -15,6 +15,42 @@ Receives and manages all user input, connecting this input to other components s
 | userLevel | `number` | The Dungeons & Dragons level, stored from user input. |
 | done | `boolean` | True if level up process is complete. Otherwise, default state is false. |
 
+## StepDescription
+
+Stores all relevant information (title, explanation of Step, choices) for a specific Step (i.e, Expertise, gained by Bards at Level 3 and Rogues at Level 6). Can be shared by multiple levels, multiple classes, and multiple class-level combiations. 
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| stepClass| `string` | The Dungeons & Dragons class. |
+| stepLevel | `number` | The Dungeons & Dragons level. |
+| stepDone | `boolean` | Default state is false. True if user indicates that Step display is no longer needed. |
+| title | `string` |  Name of specific Step. Unique identifier to each step. (i.e "Increase Spell Slots") |
+| explanation | `string` | Natural language explanation of Step. |
+| choiceList | `Array<Array<String>>` | Default state is null unless Step has choices (certain Features). Will contain spell names if learning a new spell, or spell slots if increasing spell slots. 
+| spellSlots | `Array<string>` | Only present if `title` is "Learn New Spells & Cantrips". Stores a list of spell slots that corresponds with `StepDescription`'s `stepClass` and `stepLevel`. 
+| spellNames | `Array<Array<string>` | Only present if `title` is "Increase Spell Slots". Stores a list of spells that are mapped to every available Dungeons & Dragons level. 
+### Functionality 
+| Name | Parameters | Return | Description |
+| --- | --- | --- | --- |
+| getStepClass()| none | 'string' | Returns `string` representing a Dungeons & Dragons class. |
+| getStepLevel()| none | 'number' | Returns `string` reprsenting a Dungeons & Dragons class level. |
+| getStepDone() | none | 'boolean' | Returns true if user is no longer interested in viewing current Step. Otherwise, returns false.|
+| getTitle() | none | `string` | Returns `string` representing title of current Step, which represents a unique identifier for each Step. |
+| getExplanation() | none | `string` | Returns `string` representing explanation of current Step. |
+| getChoiceList() | none | `Array<Array<string>` | Only implemented if relevant. (i.e, if Step is a Feature that has choices). Returns an `Array<Array<string>` of choices that the user can make for their character for the specific Step. |
+| getSpellSlots() | none | `Array<string>` Only implemented if relevant. (i.e, if Step's title is "Increase Spell Slots" or "Learn New Spells & Cantrips". ) Returns an `Array<string>` of spell slots that correspond with `StepDescription`'s stored `stepClass` and `stepLevel`.  
+| getSpellNames() | none | `Array<Array<string` | Only implemented if relevant. (i.e, if Step's title is "Learn New Spells & Cantrips".) Returns an `Array<string>` of spells that are mapped to all available Dungeons & Dragons levels. |
+
+### Connections
+#### Inputs
+* `LevelRecipe` - Gets `stepClass` and `stepLevel` from `LevelRecipe.
+* `SpellManager` - if `title` is "Increase Spell Slots", retrieves `Array<Array<string>>` of spells slots that correspond with class and level.
+* `SpellManager` - If `title` is "Learn New Spells & Cantrips", retrieves `Array<Array<string>> of spell slots that corresponds with specific class and level.  Also retrieves `Array<Array<string>>` of spell names for each available level. 
+#### Outputs
+* `LevelRecipe` - Provides `stepDone` to LevelRecipe to indicate that user no longer needs this Step displayed. 
+* `StepBuilder` - Provides `StepBuilder` with `title`, `explanation`, `stepClass`, `stepLevel` and `spellSlots` and `spellNames`, if present. 
+* `StepBuilder` - Provides `StepBuilder with `done` to indicate when user is done viewing current Step. 
 ### Functionality 
 | Name| Parameters | Return | Behavior |
 | --- | --- | --- | --- |
