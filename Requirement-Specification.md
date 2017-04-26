@@ -42,7 +42,7 @@
 * Steps must follow a particular format and be ordered as follows: 
   * [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases)
     * [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)
-    * Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable)
+    * Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable, which means when dictated by the Dungeons & Dragons Player's Handbook)
     * [Class Specific](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#class-specific-increases) (when applicable [Barbarian, Monk, Rogue, Sorcerer])
   * [Features](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#features)
     * Action Features (when applicable)
