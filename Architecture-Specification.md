@@ -13,13 +13,17 @@ Receives and manages all user input. Creates and updates Level's user interface.
 | userLevel | `number` | The Dungeons & Dragons level, stored from user input. |
 
 ### Functionality 
-| Name | Input | Output| Description |
+| Name | Parameters | Return | Behavior |
 | --- | --- | --- | --- |
-| displayStart() | None | None | Shows Website Title "Level" in the top center of the screen. Shows Website Slogan ‘Updating D&D 5e Characters Made Easy’ centered below title. |
-| displayChoices() | None | None | Initializes 
-| endBehavior() | `boolean` | None | 
-| resetUI() | Event handler: `onclick` | 
-| levelUpStart() | Event handler: `onclick` | none | If chosen `userClass` is contained in `RecipeBox.classList` and `userLevel` is a `number` from 1-20, retrieves a `LevelRecipe` from `RecipeBox` with the class and level that matches `userClass` and `userLevel`. Calls `levelUpStart` to begin the level-up process. |
+| displayDefault() | None | None | Renders webpage title "Level" in the top center of the screen. Renders webpage slogan "Updating D&D 5e Characters Made Easy" centered below the title. |
+| displayChoices() | None | None | Retrieves list of available classes from `RecipeBox` and builds a dropdown menu from this list to display possible class choices. Builds a dropdown menu with corresponding choices for `number`s  ranging from 1-20 to display possible level choices |
+| levelUpStart() | None | None | If chosen `userClass` is contained in `RecipeBox.classList` and `userLevel` is a `number` from 1-20, retrieves a `LevelRecipe` from `RecipeBox` with the class and level that matches `userClass` and `userLevel`. Begins the level-up process when user clicks on "Let's Begin" button. Calls `endBehavior()` when the level up process is complete. |
+| endBehavior() | None | None | Creates and displays the end-screen interface. Renders a congratulations message with chosen `userClass` and `userLevel`.  (i.e, "Congratulations! You are now a Level 3 Bard.") Creates "Level Again" button. 
+| resetUI() | None | None | When user clicks on "Level Again" button, returns interface to default state.
+
+## Pre/Post
+| Inputs | Outputs |
+
 
 ## RecipeBox
 
