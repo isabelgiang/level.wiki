@@ -13,7 +13,7 @@ Receives and manages all user input, connecting this input to other components s
 | --- | --- | --- |
 | userClass | `string` | The Dungeons & Dragons class, stored from user input. |
 | userLevel | `number` | The Dungeons & Dragons level, stored from user input. |
-| done | `boolean | True if level up process is complete. Otherwise, default state is false. |
+| done | `boolean` | True if level up process is complete. Otherwise, default state is false. |
 
 ### Functionality 
 | Name| Parameters | Return | Behavior |
@@ -53,7 +53,7 @@ Can return an `Array<string>` of classes available and a specific `LevelRecipe` 
 
 ### Connections
 #### Inputs
-* 'InputOutputHandler` - Provides the 'class' and 'level' chosen by the user. 
+* `InputOutputHandler` - Provides the 'class' and 'level' chosen by the user. 
 #### Outputs
 * `InputOutputHandler` - Returns a `LevelRecipe` that corresponds with the given `string` class and `number` level upon being called.
 * `InputOutputHandler` - Returns a `Array<string` of Dungeons & Dragons 5e classes that represent the classes that are supported by Level. e search bar with the user's current location's city and state. |
