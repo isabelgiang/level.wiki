@@ -1,7 +1,7 @@
 ## General Requirements
 * Users cannot make accounts, and their data will not be recorded or stored
 * All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
-* Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable steps, already separated in the book (D&D Player’s Handbook 5th Edition)
+* Users must be provided a short and clear instructions for how to follow the prescribed leveling up process, which must be broken into the manageable steps, already separated in the book (D&D Player’s Handbook 5th Edition. These instructions must not be longer than four sentences, and must be understandable by someone who has never played D&D or any other fantasy or combat game before.
 
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 * Users must be able to determine the purpose and scope of Level - particularly that it does not support accounts or character data storage.
