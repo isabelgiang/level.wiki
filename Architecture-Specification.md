@@ -1,15 +1,148 @@
 # Architecture Specification
 
 
-TEMPLATE COMPONENT:
+## IntroOutroHandler
 
-### Component Title
-Component's responsibilities
-Component's Data
-    data type
-Component's Functionality
-    inputs
-        data type
-    outputs
-        data type
-        properties
+A handler which manages start screen and end screen user interaction for the Level application. 
+Receives and manages all user input. Creates and updates Level's user interface.
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| userClass | `string` | The Dungeons & Dragons class, stored from user input. |
+| userLevel | `number` | The Dungeons & Dragons level, stored from user input. |
+
+### Functionality 
+| Name | Input | Output| Description |
+| --- | --- | --- | --- |
+| displayStart() | None | None | Shows Website Title "Level" in the top center of the screen. Shows Website Slogan ‘Updating D&D 5e Characters Made Easy’ centered below title. |
+| displayChoices() | None | None | Initializes 
+| endBehavior() | `boolean` | None | 
+| resetUI() | Event handler: `onclick` | 
+| levelUpStart() | Event handler: `onclick` | none | If chosen `userClass` is contained in `RecipeBox.classList` and `userLevel` is a `number` from 1-20, retrieves a `LevelRecipe` from `RecipeBox` with the class and level that matches `userClass` and `userLevel`. Calls `levelUpStart` to begin the level-up process. |
+
+## RecipeBox
+
+Manages the ...
+Stores 
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| classList | `Array<string>`| A list of Dungeons & Dragons 5e classes. Represents the appropriate user input for classes. |
+| recipeList | `Array<LevelRecipe>` | A list of `LevelRecipe`, with a corresponding recipe for each supported class and level combination.
+
+### Functionality 
+| Name | Input | Output | Description |
+| --- | --- |
+| getClassList() | None| `Array<string>` | Returns an `Array<string>` of Dungeons & Dragons 5e classes. | 
+| getRecipe() | `string`, `number` | `LevelRecipe` | Returns a `LevelRecipe` that corresponds to the given `string` class and `number` level. | 
+
+
+
+## LevelRecipe
+
+Manages the ...
+Stores the ... 
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| recipeClass | `string` | The Dungeons & Dragons class. |
+| recipeLevel | `number` | The Dungeons & Dragons level. |
+| done | `boolean` | True if `methodName` is complete. Otherwise, set to false as default. |
+| hitPointInstruction | `string` | Represents the hit point modifier. Varies depending on class. (i.e, For Bards, "1d8 + Constitution Modifier") |
+| stepList | `Array<StepDescription>` | A list that stores the appropriate `StepDescriptions` for `LevelRecipe' particular class and level. Ordered by Dungeons & Dragons rule specifications. |
+
+### Functionality 
+| Name | Input | Output | Description |
+| --- | --- | --- | --- |
+| isDone() | none | `boolean` | Returns true if . Otherwise, returns false. | 
+| 
+
+
+## StepDescription
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| userClass | `string` | The Dungeons & Dragons class. |
+| userLevel | `number` | The Dungeons & Dragons level. |
+| done | `boolean` | If false, `endBehavior` is called. |
+
+### Functionality 
+| Name | Description |
+| --- | --- |
+| Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
+
+| Inputs | Outputs |
+| --- | --- |
+| Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
+
+
+## SpellManager
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| spellSlots | `string` | The Dungeons & Dragons class. |
+| spellNames | `number` | The Dungeons & Dragons level. |
+
+### Functionality 
+| Name | Description |
+| --- | --- |
+| Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
+
+| Inputs | Outputs |
+| --- | --- |
+| Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
+
+## StepBuilder
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| userClass | `string` | The Dungeons & Dragons class. |
+| userLevel | `number` | The Dungeons & Dragons level. |
+| done | `boolean` | If false, `endBehavior` is called. |
+
+### Functionality 
+| Name | Description |
+| --- | --- |
+| Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
+
+| Inputs | Outputs |
+| --- | --- |
+| Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
+
+## PopUpBuilder
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| userClass | `string` | The Dungeons & Dragons class. Defaults  |
+| userLevel | `number` | The Dungeons & Dragons level. Defaults |
+| done | `boolean` | If true, `endBehavior` is called. Defaults as false. |
+
+### Functionality 
+| Name | Input | Output| Description |
+| --- | --- | --- | --- |
+| getAvailableClasses() | None | `Array<string>` | Retrieves an `Array<string>` of Dungeons & Dragons classes which represent appropriate user input. | 
+
+## ClippyInfo
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| userClass | `string` | The Dungeons & Dragons class. |
+| userLevel | `number` | The Dungeons & Dragons level. |
+| done | `boolean` | If false, `endBehavior` is called. |
+
+### Functionality 
+| Name | Description |
+| --- | --- |
+| Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
+
+| Inputs | Outputs |
+| --- | --- |
+| Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
