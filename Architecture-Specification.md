@@ -116,7 +116,7 @@ Stores all relevant information (title, explanation of Step, choices) for a spec
 
 ### Connections
 #### Inputs
-* `LevelRecipe` - Gets `stepClass` and `stepLevel` from `LevelRecipe.
+* `LevelRecipe` - Gets `stepClass` and `stepLevel` from `LevelRecipe`.
 * `SpellManager` - if `title` is "Increase Spell Slots", retrieves `Array<Array<string>>` of spells slots that correspond with class and level.
 * `SpellManager` - If `title` is "Learn New Spells & Cantrips", retrieves `Array<Array<string>> of spell slots that corresponds with specific class and level.  Also retrieves `Array<Array<string>>` of spell names for each available level. 
 #### Outputs
