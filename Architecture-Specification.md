@@ -57,3 +57,32 @@ Can return an `Array<string>` of classes available and a specific `LevelRecipe` 
 #### Outputs
 * `InputOutputHandler` - Returns a `LevelRecipe` that corresponds with the given `string` class and `number` level upon being called.
 * `InputOutputHandler` - Returns a `Array<string` of Dungeons & Dragons 5e classes that represent the classes that are supported by Level. e search bar with the user's current location's city and state. |
+
+
+## LevelRecipe
+
+Stores all the `StepDescriptions`, preordered by Dungeons & Dragons rule specifications, necessary for a specified class and level. Manages iteration through `StepDescriptions` and provides notice to `InputOutputHandler` when level-up process is complete. 
+
+### Properties
+| Name | Type | Description |
+| --- | --- | --- |
+| recipeClass | `string` | The Dungeons & Dragons class. |
+| recipeLevel | `number` | The Dungeons & Dragons level. |
+| done | `boolean` | True if `methodName` is complete. Otherwise, set to false as default. |
+| hitPointInstruction | `string` | Represents the hit point modifier. Varies depending on class. (i.e, For Bards, "1d8 + Constitution Modifier") |
+| stepList | `Array<StepDescription>` | A list that stores the appropriate `StepDescriptions` for `LevelRecipe' particular class and level. Ordered by Dungeons & Dragons rule specifications (i.e, Hit Points, Proficiency Bonus (if level %  4 = 1), Class-specific characteristics, Features, Magic) |
+
+### Functionality 
+| Name | Parameters | Return | Description |
+| --- | --- | --- | --- |
+| isDone() | none | `boolean` | Returns true if level-up process is complete. Otherwise, returns false. | 
+| stepInitialization() | none | none |  Iterates through `stepList` and initializes all stored `StepDescriptions`. |
+| exit() | none | none | Exits out of `StepDescription` display and returns to `IntroOutroHandler`. 
+
+### Connections
+#### Inputs
+* `InputOutputHandler` - Initialized by `InputOutputHandler` to begin iteration through the level-up process. 
+* `StepDescription` - Receives `boolean` indicating that user is finished with current `StepDescription` and is ready to iterate to the next `StepDescription`.  
+#### Outputs
+* `StepDescription` - Provides current number in level-up process based on progress in iteration, (i.e, Step 5 if current `StepDescription` is 5th in storage), user class and user level for display. Initializes `StepDescription` in order to begin display of interface.
+* `InputOutputHandler` - Returns `done` to `InputOutputHandler` upon being called to indicate that level-up process is complete. 
