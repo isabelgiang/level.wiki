@@ -47,7 +47,7 @@ Can return an `Array<string>` of classes available and a specific `LevelRecipe` 
 
 ### Functionality 
 | Name | Parameters | Return | Description |
-| --- | --- |
+| --- | --- | --- | --- |
 | getClassList() | None| `Array<string>` | Returns an `Array<string>` of Dungeons & Dragons 5e classes. | 
 | getRecipe() | `string`, `number` | `LevelRecipe` | Returns a `LevelRecipe` that corresponds to the given `string` class and `number` level. | 
 
