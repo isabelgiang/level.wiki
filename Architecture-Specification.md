@@ -40,8 +40,8 @@ Stores
 | recipeList | `Array<LevelRecipe>` | A list of `LevelRecipe`, with a corresponding recipe for each supported class and level combination.
 
 ### Functionality 
-| Name | Input | Output | Description |
-| --- | --- |
+| Name | Parameters | Return | Description |
+| --- | --- | --- | --- |
 | getClassList() | None| `Array<string>` | Returns an `Array<string>` of Dungeons & Dragons 5e classes. | 
 | getRecipe() | `string`, `number` | `LevelRecipe` | Returns a `LevelRecipe` that corresponds to the given `string` class and `number` level. | 
 
@@ -62,7 +62,7 @@ Stores the ...
 | stepList | `Array<StepDescription>` | A list that stores the appropriate `StepDescriptions` for `LevelRecipe' particular class and level. Ordered by Dungeons & Dragons rule specifications. |
 
 ### Functionality 
-| Name | Input | Output | Description |
+| Name | Parameters | Return | Description |
 | --- | --- | --- | --- |
 | isDone() | none | `boolean` | Returns true if . Otherwise, returns false. | 
 | 
@@ -78,10 +78,11 @@ Stores the ...
 | done | `boolean` | If false, `endBehavior` is called. |
 
 ### Functionality 
-| Name | Description |
-| --- | --- |
+| Name | Parameters | Return | Behavior |
+| --- | --- | --- | --- |
 | Takes the user's current location and gets their current location's city and state. | User's current location's city and state are inputted into the search bar when this button is clicked. |
 
+### Pre/Post
 | Inputs | Outputs |
 | --- | --- |
 | Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
@@ -96,10 +97,11 @@ Stores the ...
 | spellNames | `number` | The Dungeons & Dragons level. |
 
 ### Functionality 
-| Name | Description |
+| Name | Parameters | Return | Behavior
 | --- | --- |
 | Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
 
+### Pre/Post
 | Inputs | Outputs |
 | --- | --- |
 | Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
@@ -114,10 +116,11 @@ Stores the ...
 | done | `boolean` | If false, `endBehavior` is called. |
 
 ### Functionality 
-| Name | Description |
+| Name | Parameters | Return | Behavior |
 | --- | --- |
 | Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
 
+### Pre/Post
 | Inputs | Outputs |
 | --- | --- |
 | Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
@@ -132,9 +135,12 @@ Stores the ...
 | done | `boolean` | If true, `endBehavior` is called. Defaults as false. |
 
 ### Functionality 
-| Name | Input | Output| Description |
+| Name | Parameters | Return | Behavior
 | --- | --- | --- | --- |
 | getAvailableClasses() | None | `Array<string>` | Retrieves an `Array<string>` of Dungeons & Dragons classes which represent appropriate user input. | 
+
+### Pre/Post
+| Input | Output |
 
 ## ClippyInfo
 
@@ -146,10 +152,11 @@ Stores the ...
 | done | `boolean` | If false, `endBehavior` is called. |
 
 ### Functionality 
-| Name | Description |
+| Name | Parameters | Return | Behavior |
 | --- | --- |
 | Takes the user's current location and gets their current location's city and state. | kUser's current location's city and state are inputted into the search bar when this button is clicked. 
 
+### Pre/Post
 | Inputs | Outputs |
 | --- | --- |
 | Event handler: `onClick` | Replaces the content of the search bar with the user's current location's city and state. |
