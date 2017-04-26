@@ -3,8 +3,10 @@
 
 ## IntroOutroHandler
 
-A handler which manages start screen and end screen user interaction for the Level application. 
-Receives and manages all user input. Creates and updates Level's user interface.
+A handler which manages start screen and end screen user interaction and interface behavior for the Level application. 
+Creates and updates Level's user interface for start and end behavior.
+Receives and manages all user input, connecting this input to other components such as `LevelRecipe` and `RecipeBox`.
+
 
 ### Properties
 | Name | Type | Description |
@@ -21,8 +23,9 @@ Receives and manages all user input. Creates and updates Level's user interface.
 | endBehavior() | None | None | Creates and displays the end-screen interface. Renders a congratulations message with chosen `userClass` and `userLevel`.  (i.e, "Congratulations! You are now a Level 3 Bard.") Creates "Level Again" button. 
 | resetUI() | None | None | When user clicks on "Level Again" button, returns interface to default state.
 
-## Pre/Post
+### Pre/Post
 | Inputs | Outputs |
+| --- | --- |
 
 
 ## RecipeBox
