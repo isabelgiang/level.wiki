@@ -12,7 +12,7 @@
 ## Component Ownership 
 ## Release Schedule
 | Date | Goals | 
-| ---- | ---- | 
+| --------- | ---- | 
 | May 5th | Complete testable components for one Dungeons & Dragons class (Barbarian) |
 | May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class (Barbarian) |
 | May 19th | Complete application with behavior working to desired specifications for all three Dungeons & Dragons classes |
