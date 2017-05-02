@@ -1,6 +1,12 @@
 ## Communication
-### Facebook
+### Facebook - Primary 
+* 
 ### Slack
+
+### Resolving Communication Issues
+* Lack of Responsiveness
+
+* Miscommunication
 ## Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
@@ -10,6 +16,7 @@
     * Time: 
     * 
 ## Component Ownership 
+| Category | 
 ## Release Schedule
 | Date | Goals | 
 | --------- | ---- | 
