@@ -41,7 +41,7 @@
     <td rowspan="3">System Management <br/> and  Structure</td>
     <td rowspan="3">Diana Griffing</td>
     <td>IntroOutroHandler</td>
-    <td rowspan="3">PopUpBuilder</td>
+    <td rowspan="3"><ul><li>Diana has the strongest familiarity with the structure of the application's architecture, which makes her better suited for these components which handle higher level management of other components</li><li>Diana has technical skills which make her better suited for implementing these components</li></td>
   </tr>
   <tr>
     <td>StepDescription</td>
@@ -64,7 +64,6 @@
   </tr>
 
 </table>
-Try it Yourself »
 
 
 ## Release Schedule
