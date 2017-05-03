@@ -69,6 +69,7 @@ Try it Yourself »
 
 ## Release Schedule
 Schedule is timed to complete before finals week of Spring 2017 in order to accommodate focus on other finals, and to give graduating students in the project time to focus on Capstone presentations and graduation.
+
 | Date | Goals | 
 | --------- | ---- | 
 | May 5th | Complete testable components for one Dungeons & Dragons class |
