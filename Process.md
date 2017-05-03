@@ -1,12 +1,12 @@
 ## Communication
-### Facebook - Primary/Logistics
+#### Facebook - Primary/Logistics
 *  
-### Slack - Bug Reports/Problems
+#### Slack - Bug Reports/Problems
 Primarily used for coordinating and seeking support for implementation 
 * *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application), aesthetics, 
 * *#engineering* - For discussion of implementation details 
 
-### Resolving Communication Issues
+#### Resolving Communication Issues
 * Lack of Responsiveness
 
 * Miscommunication
