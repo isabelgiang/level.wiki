@@ -1,16 +1,18 @@
 # **Communication**
-## Communication Tools
+## Tools
 ### **Facebook** - *Primary/Logistics*
 Primary form of communication - 
 *  
 ### **Slack** - *Bug Reports/Support*
 Primarily used for and seeking support for implementation 
-* *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application), aesthetics, 
+* *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application) and aesthetics
 * *#engineering* - For discussion of implementation details, architecture design of application
+
+### **Google Drive** - *Documentation*
 
 ## Resolving Communication Issues
 ### Lack of Responsiveness
-
+* In the event that team members are not being responsive, other team members will contact the. After these initial attempts are made, the team member in question is responsible for contacting team members to catch up on progress and discussion missed. 
 ### Miscommunication
 * *Prevention* - 
 * *Disagreement* - Primary owners of components and subsets of the project will make an executive decision to resolve any issues
