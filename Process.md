@@ -23,9 +23,8 @@
 ## Component Ownership
 <table style="width:100%">
   <tr>
-    <th rowspan="2":Name</th>
+    <th>Name:</th>
     <td>Bill Gates</td>
-    
   </tr>
   <tr>
     <th rowspan="2">Telephone:</th>
@@ -34,8 +33,17 @@
   <tr>
     <td>55577855</td>
   </tr>
+  <tr>
+    <th rowspan="2">Telephone:</th>
+    <td>55577854</td>
+  </tr>
+  <tr>
+    <td>55577855</td>
+  </tr>
+
 </table>
 Try it Yourself »
+
 
 ## Release Schedule
 | Date | Goals | 
