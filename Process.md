@@ -29,7 +29,7 @@
     <td>Why?</td>
   </tr>
   <tr>
-    <th rowspan="2">Recipe Construction <br/> and Storage:</th>
+    <td rowspan="2">Recipe Construction <br/> and Storage:</td>
     <td rowspan="2">Isabel Giang</td>
     <td>55577854</td>
   </tr>
@@ -37,7 +37,7 @@
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="2">System Management <br/> and  Structure</th>
+    <td rowspan="2">System Management <br/> and  Structure</td>
     <td rowspan="2">Diana Griffing</td>
     <td>IntroOutroHandler</td>
   </tr>
@@ -45,7 +45,7 @@
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="3">Information Retrieval <br/> and Interface Formatting:</th>
+    <td rowspan="3">Information Retrieval <br/> and Interface Formatting:</td>
     <td rowspan="3">Sopheak Neak</td>
     <td>StepBuilder</td>
   </tr>
