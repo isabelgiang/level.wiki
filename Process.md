@@ -9,7 +9,8 @@ Primarily used for and seeking support for implementation
 * *#engineering* - For discussion of implementation details, architecture design of application
 
 ### **Google Drive** - *Documentation*
-Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting so team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed. Will also help to avoid miscommunication.
+* Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting
+* Will also help to avoid miscommunication as team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed. 
 
 ## Resolving Communication Issues
 ### Lack of Responsiveness
