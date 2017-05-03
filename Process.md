@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <td>LevelRecipes</td>
-    <td> rowspan="2">Test</td>
+    <td rowspan="2">Test</td>
   </tr>
   <tr>
     <td rowspan="3">System Management <br/> and  Structure</td>
@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td>PopUpBuilder</td>
-    <td rowspan="3">PopUpBuilder</td>
+    <td> rowspan="3">PopUpBuilder</td>
   </tr>
 
 </table>
