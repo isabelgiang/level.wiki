@@ -84,7 +84,7 @@ For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy i
 
 
 ## Release Schedule
-Schedule is timed to complete before finals week of Spring 2017 in order to accommodate focus on other finals, and to give graduating students in the project time to focus on Capstone presentations and graduation.
+Schedule is timed to complete before finals week of Spring 2017 in order to accommodate focus on other finals, and to give graduating students in the project time to focus on Capstone presentations and graduation. We want to aggressively approach this application, and make sure we have enough room for failures. We chose our release as the 26th to give us an extra week of cushion, which hopefully will not be necessary as it would encroach on other schedules of finals and graduation. We then worked our way back setting realistic steps so that we achieve a completed product on the 26th. Following these deadlines will be the practices that ensure our completion.
 
 | Date | Goals | 
 | --------- | ---- | 
@@ -93,5 +93,4 @@ Schedule is timed to complete before finals week of Spring 2017 in order to acco
 | May 19th | Complete application with behavior working to desired specifications <br/>for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior <br/> for all three supported Dungeons & Dragons classes |
 ## Contingency Plans
-During weekly Thursday meetings, we will assess our process and our level of progress and if our level of progress is not to the goal that. 
-A
+During weekly Thursday meetings, we will assess our process and our level of progress, if our level of progress is not to the goals stated above, we will combine our work efforts to make sure anyone having difficulty meeting their assigned work has the help and support they need.
