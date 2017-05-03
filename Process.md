@@ -93,4 +93,6 @@ Schedule is timed to complete before finals week of Spring 2017 in order to acco
 | May 19th | Complete application with behavior working to desired specifications <br/>for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior <br/> for all three supported Dungeons & Dragons classes |
 ## Contingency Plans
-During weekly Thursday meetings, we will assess our process and our level of progress, if our level of progress is not to the goals stated above, we will combine our work efforts to make sure anyone having difficulty meeting their assigned work has the help and support they need.
+During weekly Thursday meetings, we will assess our process and our level of progress, if our level of progress is not to the goals stated above, we will explicitly determine what needs to be finished in order to be caught up (i.e, a specific subset of code, a specific set of mockups, etc) and coordinate to create a plan that ensures this work is complete along with future tasks.
+
+If this is a an issue that seems to result from a flaw in our process, we will reassess our current procedures and change them based on where we have fallen behind and why. 
