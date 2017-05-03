@@ -31,10 +31,10 @@ For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy i
     <th>Why?</th>
   </tr>
   <tr>
-    <td rowspan="2">Recipe Construction <br/> and Storage:</td>
+    <td rowspan="2">Recipe Construction <br/> and Storage</td>
     <td rowspan="2">Isabel Giang</td>
     <td>RecipeBox</td>
-    <td rowspan="2"></td>
+    <td rowspan="2"><ul><li>RecipeBox and LevelRecipes require less technical ability to implement and manage, which is better suited for Isabel's skillset and ability. </li></ul></td>
   </tr>
   <tr>
     <td>`LevelRecipes`</td>
@@ -56,7 +56,7 @@ For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy i
     <td rowspan="3">Information Retrieval <br/> and Interface Formatting:</td>
     <td rowspan="3">Sopheak Neak</td>
     <td>StepBuilder</td>
-    <td rowspan="3"><ul><li>Sopheak has the strongest familiarity with the JavaScript libraries that we will be using to construct our interfaces, which these components heavily manage.</li> <li>Sopheak has the best understanding of how to successfully create and manage JSON files for ClippysInfo</li>/td>
+    <td rowspan="3"><ul><li>Sopheak has the strongest familiarity with the JavaScript libraries that we will be using to construct our interfaces, which these components heavily manage.</li> <li>Sopheak has the best understanding of how to successfully create and manage JSON files for ClippysInfo</li></ul></td>
   </tr>
   <tr>
     <td>ClippysInfo</td>
