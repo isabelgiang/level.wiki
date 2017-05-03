@@ -46,7 +46,9 @@
   </tr>
   <tr>
     <td>SpellManager</td>
+    <td rowspan="3">PopUpBuilder</td>
   </tr>
+
   <tr>
     <td rowspan="3">Information Retrieval <br/> and Interface Formatting:</td>
     <td rowspan="3">Sopheak Neak</td>
@@ -57,6 +59,9 @@
   </tr>
   <tr>
     <td>PopUpBuilder</td>
+  </tr>
+  <tr>
+    <td rowspan="3">PopUpBuilder</td>
   </tr>
 </table>
 Try it Yourself »
