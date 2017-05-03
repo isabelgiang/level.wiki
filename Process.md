@@ -1,5 +1,5 @@
 # **Communication**
-## *Tools*
+## *Communication Tools*
 ### **Facebook** - *Primary/Logistics*
 * Primary form of communication as it is easily and quickly accessible to all group members.
 * Tagging feature (i.e, @Isabel Giang)
