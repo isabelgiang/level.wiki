@@ -1,9 +1,10 @@
 # Communication
 ## Communication Tools
 ### Facebook - *Primary/Logistics*
+Primary form of communication - 
 *  
-### Slack - *Bug Reports/Problems*
-Primarily used for coordinating and seeking support for implementation 
+### Slack - *Bug Reports/Support*
+Primarily used for and seeking support for implementation 
 * *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application), aesthetics, 
 * *#engineering* - For discussion of implementation details, architecture design of application
 
@@ -11,6 +12,8 @@ Primarily used for coordinating and seeking support for implementation
 ### Lack of Responsiveness
 
 ### Miscommunication
+* Preventi
+* In cases of disagreement, primary owners of components and subsets of the project will make an executive decision to resolve any issues
 ## Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
