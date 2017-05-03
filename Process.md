@@ -22,6 +22,13 @@
     * Time: Scheduled from 6 - 10 PM (in special circumstances, depending on necessity)
     * Location: Online, through Google Hangout or Slack coordination
     * Purpose: Monday meetings would serves as a checkpoint for any assignment that is due for the week. It’s a quick sync meeting with everyone as an assurance that we are ready to complete our assignment. Monday meetings are optional and would be mutually agreed.
+### Project Management
+* Tasks are assigned on **Thursday mornings**:
+    * By assigning tasks early in the week, we can ensure that there is enough time for project members to plan accordingly and get feedback and help from other project members if needed.
+* Tasks, regardless of quality, must be finished by the following week:
+    * This ensures that all group members will make progress on something, even if it is not perfect. 
+* Members provide an update on their progress by Monday.
+    * Provides opportunity for project manager to determine if any additional steps or changes need to be made in order to complete our necessary work for that week, and allows team members a delegated time to get help from other team members if necessary.
 ### GitHub
 * Teammates must make their own branch
     * Personal branch is a good way for members to explore coding challenges that we have without the concern of “breaking” the program. It gives additional room for members to learn, find defects, and debug their own code/assigned components. 
