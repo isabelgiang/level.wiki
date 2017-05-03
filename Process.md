@@ -37,12 +37,12 @@ For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy i
     <td rowspan="2"><ul><li>RecipeBox and LevelRecipes require less technical ability to implement and manage, which is better suited for Isabel's skillset and ability. </li></ul></td>
   </tr>
   <tr>
-    <td>`LevelRecipes`</td>
+    <td>LevelRecipes</td>
   </tr>
   <tr>
     <td rowspan="3">System Management <br/> and  Structure</td>
     <td rowspan="3">Diana Griffing</td>
-    <td>`IntroOutroHandler`</td>
+    <td>IntroOutroHandler</td>
     <td rowspan="3"><ul><li>Diana has the strongest familiarity with the structure of the application's architecture, which makes her better suited for these components which handle higher level management of other components</li><li>Diana has technical skills which make her better suited for implementing these components</li></ul></td>
   </tr>
   <tr>
@@ -78,3 +78,4 @@ Schedule is timed to complete before finals week of Spring 2017 in order to acco
 | May 19th | Complete application with behavior working to desired specifications <br/>for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior <br/> for all three supported Dungeons & Dragons classes |
 ## Contingency Plans
+During 
