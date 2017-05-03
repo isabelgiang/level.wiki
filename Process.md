@@ -23,11 +23,12 @@
 ## Component Ownership
 <table style="width:100%">
   <tr>
-    <th>Name:</th>
-    <td>Bill Gates</td>
+    <th>Category</th>
+    <td>Component</td>
   </tr>
   <tr>
     <th rowspan="2">Telephone:</th>
+    <th rowspan="2">Author:</th>
     <td>55577854</td>
   </tr>
   <tr>
@@ -35,6 +36,15 @@
   </tr>
   <tr>
     <th rowspan="2">Telephone:</th>
+    <th rowspan="2">Author:</th>
+    <td>55577854</td>
+  </tr>
+  <tr>
+    <td>55577855</td>
+  </tr>
+  <tr>
+    <th rowspan="2">Telephone:</th>
+    <th rowspan="2">Author:</th>
     <td>55577854</td>
   </tr>
   <tr>
