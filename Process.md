@@ -22,6 +22,12 @@
     * Time: Scheduled from 6 - 10 PM (in special circumstances, depending on necessity)
     * Location: Online, through Google Hangout or Slack coordination
     * Purpose: Monday meetings would serves as a checkpoint for any assignment that is due for the week. It’s a quick sync meeting with everyone as an assurance that we are ready to complete our assignment. Monday meetings are optional and would be mutually agreed.
+### GitHub
+* Teammates must make their own branch
+    * Personal branch is a good way for members to explore coding challenges that we have without the concern of “breaking” the program. It gives additional room for members to learn, find defects, and debug their own code/assigned components. 
+* Must mutually agree among the team before pushing to master
+    *  Master branch is and should be a sanctuary. Changes to the master branch should be viewed as final decisions and be given proper weight and consideration accordingly. 
+
 ## Component Ownership
 Overall, components are grouped and delegated based on level of technical ability to reasonably handle implementation of specific components, and the interconnectedness of the components. 
 For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy interaction and exchange of data between the two components, so it makes sense to implement them together. 
