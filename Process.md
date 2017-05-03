@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td>PopUpBuilder</td>
-    <td> rowspan="3">PopUpBuilder</td>
+    <td rowspan="3">PopUpBuilder</td>
   </tr>
 
 </table>
