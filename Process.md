@@ -24,28 +24,29 @@
 <table style="width:100%">
   <tr>
     <th>Category</th>
+    <td>Owner</td>
     <td>Component</td>
-    <td>Author</td>
+    <td>Why?</td>
   </tr>
   <tr>
-    <th rowspan="2">Telephone:</th>
-    <th rowspan="2">Author:</th>
+    <th rowspan="2">Recipe Construction and Storage:</th>
+    <th rowspan="2">Isabel Giang:</th>
     <td>55577854</td>
   </tr>
   <tr>
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="2">Telephone:</th>
-    <th rowspan="2">Author:</th>
+    <th rowspan="2">System Management and Structure</th>
+    <th rowspan="2">Diana Griffing:</th>
     <td>55577854</td>
   </tr>
   <tr>
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="2">Telephone:</th>
-    <th rowspan="2">Author:</th>
+    <th rowspan="2">Information Retrieval and Interface Formatting:</th>
+    <th rowspan="2">Sopheak Neak</th>
     <td>55577854</td>
   </tr>
   <tr>
