@@ -23,8 +23,9 @@
 ## Component Ownership
 <table style="width:100%">
   <tr>
-    <th>Name:</th>
+    <th rowspan="2":Name</th>
     <td>Bill Gates</td>
+    
   </tr>
   <tr>
     <th rowspan="2">Telephone:</th>
