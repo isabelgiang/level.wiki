@@ -17,8 +17,8 @@
 ### Lack of Responsiveness
 * In the event that team members are not being responsive, other team members will contact the. After these initial attempts are made, the team member in question is responsible for contacting team members to catch up on progress and discussion missed. 
 ### Miscommunication
-* *Prevention* - 
-* *Disagreement* - Primary owners of components and subsets of the project will make an executive decision to resolve any issues
+* Team members will refer to meeting agendas and past project documentation (i.e, archieecture specification, design specification) for clarification
+* In the event of disagreement, primary owners of components and subsets of the project will make an executive decision to resolve any issues
 # Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
