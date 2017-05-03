@@ -1,5 +1,5 @@
 # **Communication**
-## Tools
+## *Tools*
 ### **Facebook** - *Primary/Logistics*
 * Primary form of communication as it is easily and quickly accessible to all group members.
 * Tagging feature (i.e, @Isabel Giang)
@@ -13,7 +13,7 @@
 * Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting
 * Will also help to avoid miscommunication as team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed. 
 
-## Resolving Communication Issues
+## *Resolving Communication Issues*
 ### Lack of Responsiveness
 * In the event that team members are not being responsive, other team members will contact the. After these initial attempts are made, the team member in question is responsible for contacting team members to catch up on progress and discussion missed. 
 ### Miscommunication
