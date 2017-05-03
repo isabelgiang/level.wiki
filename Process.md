@@ -32,35 +32,35 @@
     <td rowspan="2">Recipe Construction <br/> and Storage:</td>
     <td rowspan="2">Isabel Giang</td>
     <td>RecipeBox</td>
+    <td rowspan="2">Test</td>
   </tr>
   <tr>
     <td>LevelRecipes</td>
-    <td rowspan="2">Test</td>
   </tr>
   <tr>
     <td rowspan="3">System Management <br/> and  Structure</td>
     <td rowspan="3">Diana Griffing</td>
     <td>IntroOutroHandler</td>
+    <td rowspan="3">PopUpBuilder</td>
   </tr>
   <tr>
     <td>StepDescription</td>
   </tr>
   <tr>
     <td>SpellManager</td>
-    <td rowspan="3">PopUpBuilder</td>
   </tr>
 
   <tr>
     <td rowspan="3">Information Retrieval <br/> and Interface Formatting:</td>
     <td rowspan="3">Sopheak Neak</td>
     <td>StepBuilder</td>
+    <td rowspan="3">PopUpBuilder</td>
   </tr>
   <tr>
     <td>ClippysInfo</td>
   </tr>
   <tr>
     <td>PopUpBuilder</td>
-    <td rowspan="3">PopUpBuilder</td>
   </tr>
 
 </table>
