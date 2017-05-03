@@ -17,9 +17,11 @@
 * Thursday Meetings
     * Time: Scheduled from 6 - 10 PM, 2 hours duration
     * Location: On campus - either in a study room (specific location based on availability; generally Odegaard)
+    * Purpose: Thursday weekly meetings would allow all of us to receive updates from one another, getting feedback for everyone’s responsibilities, delegate tasks in a timely manner with realistic deadlines, and give us an opportunity to have open discussion of what we have currently completed. It is also an opportunity for us to assess whether we have met the previous week's goals and to determine steps to change our process if necessary.
 * Monday Meetings 
-    * Time: 
-    * 
+    * Time: Scheduled from 6 - 10 PM (in special circumstances, depending on necessity)
+    * Location: Online, through Google Hangout or Slack coordination
+    * Purpose: Monday meetings would serves as a checkpoint for any assignment that is due for the week. It’s a quick sync meeting with everyone as an assurance that we are ready to complete our assignment. Monday meetings are optional and would be mutually agreed.
 ## Component Ownership
 Overall, components are grouped and delegated based on level of technical ability to reasonably handle implementation of specific components, and the interconnectedness of the components. 
 For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy interaction and exchange of data between the two components, so it makes sense to implement them together. 
@@ -78,4 +80,5 @@ Schedule is timed to complete before finals week of Spring 2017 in order to acco
 | May 19th | Complete application with behavior working to desired specifications <br/>for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior <br/> for all three supported Dungeons & Dragons classes |
 ## Contingency Plans
-During 
+During weekly Thursday meetings, we will assess our process and our level of progress and if our level of progress is not to the goal that. 
+A
