@@ -1,5 +1,9 @@
 ## Communication
 ### Communication Tools
+| Tool | Main Purpose | Details |
+| ---- | ------------ | ------- |
+| Facebook | Primary/Logistics | * Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members. * Tagging feature (i.e, @Isabel Giang) will be utilized for discussing matters directly related to an individual's work or other communication that requires directly addressing an individual.|
+| Slack | Collaboration | Channel |
 #### **Facebook** - *Primary/Logistics*
 * Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members.
 * Tagging feature (i.e, @Isabel Giang) will be utilized for discussing matters directly related to an individual's work or other communication that requires directly addressing an individual.
