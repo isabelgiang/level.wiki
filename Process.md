@@ -33,7 +33,7 @@ For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy i
   <tr>
     <td rowspan="2">Recipe Construction <br/> and Storage:</td>
     <td rowspan="2">Isabel Giang</td>
-    <td>`RecipeBox`</td>
+    <td>RecipeBox</td>
     <td rowspan="2"></td>
   </tr>
   <tr>
@@ -46,23 +46,23 @@ For example, the behavior of `RecipeBox` and `LevelRecipes` necessitates heavy i
     <td rowspan="3"><ul><li>Diana has the strongest familiarity with the structure of the application's architecture, which makes her better suited for these components which handle higher level management of other components</li><li>Diana has technical skills which make her better suited for implementing these components</li></ul></td>
   </tr>
   <tr>
-    <td> `StepDescription` </td>
+    <td> StepDescription </td>
   </tr>
   <tr>
-    <td>`SpellManager`</td>
+    <td>SpellManager</td>
   </tr>
 
   <tr>
     <td rowspan="3">Information Retrieval <br/> and Interface Formatting:</td>
     <td rowspan="3">Sopheak Neak</td>
-    <td>`StepBuilder`</td>
-    <td rowspan="3">`PopUpBuilder`</td>
+    <td>StepBuilder</td>
+    <td rowspan="3"><ul><li>Sopheak has the strongest familiarity with the JavaScript libraries that we will be using to construct our interfaces, which these components heavily manage.</li> <li>Sopheak has the best understanding of how to successfully create and manage JSON files for ClippysInfo</li>/td>
   </tr>
   <tr>
-    <td>`ClippysInfo`</td>
+    <td>ClippysInfo</td>
   </tr>
   <tr>
-    <td>`PopUpBuilder`</td>
+    <td>PopUpBuilder</td>
   </tr>
 
 </table>
