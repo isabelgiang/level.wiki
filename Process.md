@@ -37,7 +37,7 @@
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="2">System Management and Structure</th>
+    <th rowspan="2">System Management <br/> and  Structure</th>
     <th rowspan="2">Diana Griffing:</th>
     <td>55577854</td>
   </tr>
