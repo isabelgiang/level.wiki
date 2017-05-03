@@ -1,4 +1,4 @@
-# **COMMUNICATION**
+# COMMUNICATION
 ## Communication Tools
 ### **Facebook** - *Primary/Logistics*
 * Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members.
