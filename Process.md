@@ -21,6 +21,7 @@
     * Time: 
     * 
 ## Component Ownership
+Overall, components are grouped and delegated based on level of technical ability to reasonably handle implementation of specific components, and the interconnectedness of the components. For example, the behavior of RecipeBox and LevelRecipes necessitates heavy interaction and exchange of data between the two components, so it makes sense to implement them together. 
 <table style="width:100%">
   <tr>
     <th>Category</th>
@@ -32,7 +33,7 @@
     <td rowspan="2">Recipe Construction <br/> and Storage:</td>
     <td rowspan="2">Isabel Giang</td>
     <td>RecipeBox</td>
-    <td rowspan="2">Test</td>
+    <td rowspan="2"></td>
   </tr>
   <tr>
     <td>LevelRecipes</td>
@@ -41,7 +42,7 @@
     <td rowspan="3">System Management <br/> and  Structure</td>
     <td rowspan="3">Diana Griffing</td>
     <td>IntroOutroHandler</td>
-    <td rowspan="3"><ul><li>Diana has the strongest familiarity with the structure of the application's architecture, which makes her better suited for these components which handle higher level management of other components</li><li>Diana has technical skills which make her better suited for implementing these components</li></td>
+    <td rowspan="3"><ul><li>Diana has the strongest familiarity with the structure of the application's architecture, which makes her better suited for these components which handle higher level management of other components</li><li>Diana has technical skills which make her better suited for implementing these components</li></ul></td>
   </tr>
   <tr>
     <td>StepDescription</td>
