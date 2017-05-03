@@ -21,7 +21,7 @@
     * Time: 
     * 
 ## Component Ownership
-<table style="width:50%">
+<table style="width:100%">
   <tr>
     <th>Category</th>
     <td>Owner</td>
@@ -30,7 +30,7 @@
   </tr>
   <tr>
     <th rowspan="2">Recipe Construction <br/> and Storage:</th>
-    <th rowspan="2">Isabel Giang:</th>
+    <td rowspan="2">Isabel Giang</td>
     <td>55577854</td>
   </tr>
   <tr>
@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <th rowspan="2">System Management <br/> and  Structure</th>
-    <th rowspan="2">Diana Griffing:</th>
+    <td rowspan="2">Diana Griffing</td>
     <td>55577854</td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <th rowspan="2">Information Retrieval <br/> and Interface Formatting:</th>
-    <th rowspan="2">Sopheak Neak</th>
+    <td rowspan="2">Sopheak Neak</td>
     <td>55577854</td>
   </tr>
   <tr>
