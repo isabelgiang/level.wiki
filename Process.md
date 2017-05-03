@@ -1,15 +1,15 @@
 # COMMUNICATION
-## Communication Tools
-### **Facebook** - *Primary/Logistics*
+### Communication Tools
+#### **Facebook** - *Primary/Logistics*
 * Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members.
 * Tagging feature (i.e, @Isabel Giang) will be utilized for discussing matters directly related to an individual's work or other communication that requires directly addressing an individual.
-### **Slack** - *Collaboration*
+#### **Slack** - *Collaboration*
 * Primarily utilized for working together during planned coordination remotely and resolving bug reports. Discussion will be delegated to the appropriate channel based on its level of complexity. 
 * Discussion Organization:
     * *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application) and aesthetics
     * *#engineering* - For discussion of implementation details, architecture design of application
 
-### **Google Drive** - *Documentation*
+#### **Google Drive** - *Documentation*
 * Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting
 * Will also help to avoid miscommunication as team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed. 
 
