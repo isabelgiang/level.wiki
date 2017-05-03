@@ -28,12 +28,11 @@
     * Time: 
     * 
 # COMPONENT OWNERSHIP
-| Category | 
 # RELEASE SCHEDULE
 | Date | Goals | 
 | --------- | ---- | 
-| May 5th | Complete testable components for one Dungeons & Dragons class (Barbarian) |
-| May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class (Barbarian) |
+| May 5th | Complete testable components for one Dungeons & Dragons class |
+| May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class  |
 | May 19th | Complete application with behavior working to desired specifications for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior for all three supported Dungeons & Dragons classes |
 # CONTINGENCY PLANS
