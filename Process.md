@@ -39,20 +39,22 @@
   <tr>
     <th rowspan="2">System Management <br/> and  Structure</th>
     <td rowspan="2">Diana Griffing</td>
-    <td>55577854</td>
+    <td>IntroOutroHandler</td>
   </tr>
   <tr>
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="2">Information Retrieval <br/> and Interface Formatting:</th>
-    <td rowspan="2">Sopheak Neak</td>
-    <td>55577854</td>
+    <th rowspan="3">Information Retrieval <br/> and Interface Formatting:</th>
+    <td rowspan="3">Sopheak Neak</td>
+    <td>StepBuilder</td>
   </tr>
   <tr>
-    <td>55577855</td>
+    <td>ClippysInfo</td>
   </tr>
-
+  <tr>
+    <td>PopUpBuilder</td>
+  </tr>
 </table>
 Try it Yourself »
 
