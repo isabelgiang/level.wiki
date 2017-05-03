@@ -14,7 +14,7 @@ Primarily used for and seeking support for implementation
 ### Miscommunication
 * *Prevention* - 
 * *Disagreement* - Primary owners of components and subsets of the project will make an executive decision to resolve any issues
-## Coordination and Planning
+# Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
     * Time: Scheduled from 6 - 10 PM, 2 hours duration
@@ -22,13 +22,13 @@ Primarily used for and seeking support for implementation
 * Monday Meetings 
     * Time: 
     * 
-## Component Ownership 
+# Component Ownership 
 | Category | 
-## Release Schedule
+# Release Schedule
 | Date | Goals | 
 | --------- | ---- | 
 | May 5th | Complete testable components for one Dungeons & Dragons class (Barbarian) |
 | May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class (Barbarian) |
 | May 19th | Complete application with behavior working to desired specifications for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior for all three supported Dungeons & Dragons classes |
-## Contingency Plan
+# Contingency Plan
