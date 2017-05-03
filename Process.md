@@ -6,11 +6,6 @@
 | Slack | Collaboration |<ul><li>Primarily utilized for working together during planned coordination remotely and resolving bug reports. Discussion will be delegated to the appropriate channel based on its level of complexity.</li><li>Discussion Organization: <ul><li>*#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application) and aesthetics</li> <li>*#engineering* - For discussion of implementation details, architecture design of application</li></li></ul> |
 | Google Drive | Documentation | <ul><li>Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting</li> <li>Will also help to avoid miscommunication as team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed.</li> |
 
-
-#### **Google Drive** - *Documentation*
-* 
-* 
-
 ### Resolving Communication Issues
 #### Lack of Responsiveness
 * In the event that team members are not being responsive, other team members will contact the. After these initial attempts are made, the team member in question is responsible for contacting team members to catch up on progress and discussion missed. 
