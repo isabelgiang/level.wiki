@@ -1,4 +1,4 @@
-# COMMUNICATION
+# Communication
 ### Communication Tools
 #### **Facebook** - *Primary/Logistics*
 * Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members.
@@ -13,13 +13,13 @@
 * Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting
 * Will also help to avoid miscommunication as team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed. 
 
-## Resolving Communication Issues
-### Lack of Responsiveness
+### Resolving Communication Issues
+#### Lack of Responsiveness
 * In the event that team members are not being responsive, other team members will contact the. After these initial attempts are made, the team member in question is responsible for contacting team members to catch up on progress and discussion missed. 
-### Miscommunication
+#### Miscommunication
 * Team members will refer to meeting agendas and past project documentation (i.e, architecture specification, design specification) for clarification
 * In the event of disagreement, primary owners of components and subsets of the project will make an executive decision to resolve any issues
-# COORDINATION AND PLANNING
+# Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
     * Time: Scheduled from 6 - 10 PM, 2 hours duration
@@ -27,12 +27,12 @@
 * Monday Meetings 
     * Time: 
     * 
-# COMPONENT OWNERSHIP
-# RELEASE SCHEDULE
+# Component Ownership
+# Release Schedule
 | Date | Goals | 
 | --------- | ---- | 
 | May 5th | Complete testable components for one Dungeons & Dragons class |
 | May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class  |
 | May 19th | Complete application with behavior working to desired specifications for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior for all three supported Dungeons & Dragons classes |
-# CONTINGENCY PLANS
+# Contingency Plans
