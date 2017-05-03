@@ -12,8 +12,8 @@ Primarily used for and seeking support for implementation
 ### Lack of Responsiveness
 
 ### Miscommunication
-* Preventi
-* In cases of disagreement, primary owners of components and subsets of the project will make an executive decision to resolve any issues
+* *Prevention* - 
+* *Disagreement* - Primary owners of components and subsets of the project will make an executive decision to resolve any issues
 ## Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
