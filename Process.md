@@ -25,6 +25,7 @@
   <tr>
     <th>Category</th>
     <td>Component</td>
+    <td>Author</td>
   </tr>
   <tr>
     <th rowspan="2">Telephone:</th>
