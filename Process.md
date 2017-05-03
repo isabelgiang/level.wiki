@@ -1,4 +1,4 @@
-# Communication
+## Communication
 ### Communication Tools
 #### **Facebook** - *Primary/Logistics*
 * Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members.
@@ -19,7 +19,7 @@
 #### Miscommunication
 * Team members will refer to meeting agendas and past project documentation (i.e, architecture specification, design specification) for clarification
 * In the event of disagreement, primary owners of components and subsets of the project will make an executive decision to resolve any issues
-# Coordination and Planning
+## Coordination and Planning
 ### Weekly Meetings
 * Thursday Meetings
     * Time: Scheduled from 6 - 10 PM, 2 hours duration
@@ -27,12 +27,12 @@
 * Monday Meetings 
     * Time: 
     * 
-# Component Ownership
-# Release Schedule
+## Component Ownership
+## Release Schedule
 | Date | Goals | 
 | --------- | ---- | 
 | May 5th | Complete testable components for one Dungeons & Dragons class |
 | May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class  |
 | May 19th | Complete application with behavior working to desired specifications for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior for all three supported Dungeons & Dragons classes |
-# Contingency Plans
+## Contingency Plans
