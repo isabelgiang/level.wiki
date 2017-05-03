@@ -1,10 +1,10 @@
 # **Communication**
 ## *Communication Tools*
 ### **Facebook** - *Primary/Logistics*
-* Primary form of communication as it is easily and quickly accessible to all group members.
-* Tagging feature (i.e, @Isabel Giang)
-### **Slack** - *Bug Reports/Support*
-* 
+* Primary mode for informal communication, meeting coordination, urgent messages and other asynchronous communication as it is easily, reliably and quickly accessible to all group members.
+* Tagging feature (i.e, @Isabel Giang) will be utilized for discussing matters directly related to an individual's work or other communication that requires directly addressing an individual.
+### **Slack** - *Collaboration*
+* Primarily utilized for working together during planned coordination remotely and resolving bug reports. Discussion will be delegated to the appropriate channel based on its level of complexity. 
 * Discussion Organization:
     * *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application) and aesthetics
     * *#engineering* - For discussion of implementation details, architecture design of application
