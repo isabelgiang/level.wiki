@@ -1,9 +1,9 @@
-# Communication
+# **Communication**
 ## Communication Tools
-### Facebook - *Primary/Logistics*
+### **Facebook** - *Primary/Logistics*
 Primary form of communication - 
 *  
-### Slack - *Bug Reports/Support*
+### **Slack** - *Bug Reports/Support*
 Primarily used for and seeking support for implementation 
 * *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application), aesthetics, 
 * *#engineering* - For discussion of implementation details, architecture design of application
