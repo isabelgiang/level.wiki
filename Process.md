@@ -29,7 +29,7 @@
     <td>Why?</td>
   </tr>
   <tr>
-    <th rowspan="2">Recipe Construction and Storage:</th>
+    <th rowspan="2">Recipe Construction <br/> and Storage:</th>
     <th rowspan="2">Isabel Giang:</th>
     <td>55577854</td>
   </tr>
@@ -45,7 +45,7 @@
     <td>55577855</td>
   </tr>
   <tr>
-    <th rowspan="2">Information Retrieval and Interface Formatting:</th>
+    <th rowspan="2">Information Retrieval <br/> and Interface Formatting:</th>
     <th rowspan="2">Sopheak Neak</th>
     <td>55577854</td>
   </tr>
