@@ -61,7 +61,7 @@ Try it Yourself »
 | Date | Goals | 
 | --------- | ---- | 
 | May 5th | Complete testable components for one Dungeons & Dragons class |
-| May 12th | Complete application with behavior working to desired specifications for one Dungeons & Dragons class  |
-| May 19th | Complete application with behavior working to desired specifications for all three Dungeons & Dragons classes |
+| May 12th | Complete application with behavior working to desired specifications <br/>for one Dungeons & Dragons class  |
+| May 19th | Complete application with behavior working to desired specifications <br/>for all three Dungeons & Dragons classes |
 | May 26th | Complete application with defect-free behavior <br/> for all three supported Dungeons & Dragons classes |
 ## Contingency Plans
