@@ -1,14 +1,15 @@
 # **Communication**
 ## Tools
 ### **Facebook** - *Primary/Logistics*
-Primary form of communication - 
-*  
+Primary form of communication as it is easily and quickly accessible to all group members.
+
 ### **Slack** - *Bug Reports/Support*
 Primarily used for and seeking support for implementation 
 * *#design* - For discussion of higher level concepts (i.e, revisions to included features or overall structure of application) and aesthetics
 * *#engineering* - For discussion of implementation details, architecture design of application
 
 ### **Google Drive** - *Documentation*
+Will be utilized to document meeting agendas that summarize discussions, progress made and to-do lists for each formal meeting so team members can quickly and easily catch up on past discussions if meetings are missed, or quickly remember ideas and decisions previously discussed. Will also help to avoid miscommunication.
 
 ## Resolving Communication Issues
 ### Lack of Responsiveness
