@@ -24,9 +24,9 @@
 <table style="width:100%">
   <tr>
     <th>Category</th>
-    <td>Owner</td>
-    <td>Component</td>
-    <td>Why?</td>
+    <th>Owner</th>
+    <th>Component</th>
+    <th>Why?</th>
   </tr>
   <tr>
     <td rowspan="2">Recipe Construction <br/> and Storage:</td>
