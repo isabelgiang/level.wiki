@@ -31,18 +31,21 @@
   <tr>
     <td rowspan="2">Recipe Construction <br/> and Storage:</td>
     <td rowspan="2">Isabel Giang</td>
-    <td>55577854</td>
+    <td>RecipeBox</td>
   </tr>
   <tr>
-    <td>55577855</td>
+    <td>LevelRecipes</td>
   </tr>
   <tr>
-    <td rowspan="2">System Management <br/> and  Structure</td>
-    <td rowspan="2">Diana Griffing</td>
+    <td rowspan="3">System Management <br/> and  Structure</td>
+    <td rowspan="3">Diana Griffing</td>
     <td>IntroOutroHandler</td>
   </tr>
   <tr>
-    <td>55577855</td>
+    <td>StepDescription</td>
+  </tr>
+  <tr>
+    <td>SpellManager</td>
   </tr>
   <tr>
     <td rowspan="3">Information Retrieval <br/> and Interface Formatting:</td>
