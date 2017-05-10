@@ -87,7 +87,7 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes. | 1. Select "Barbarian" for the class, level "1" for the level and iterate through the level-up process to Step 3. <br> 2. Open the DnD 5e API, query `barbarian-features` and verify that the displayed text is the same as the JSON text stored in the API. <br> 3. Go to the [Roll 20 page for Barbarian](https://roll20.net/compendium/dnd5e/Classes:Fighter#content) and verify that the features stored are correct. <br> 4. Repeat steps 1-3 for the class "Druid" and the class "Bard", querying the API with `{class-name}-features`, and for different levels of "Barbarian". |
+| Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes. | 1. Select "Barbarian" for the class, level "1" for the level and iterate through the level-up process to Step 3. <br> 2. Open the DnD 5e API, query `barbarian-features` and verify that the displayed text is the same as the JSON text stored in the API. <br> 3. Go to the [Roll 20 page for Barbarian](https://roll20.net/compendium/dnd5e/Classes:Druid#content) and verify that the features stored are correct. <br> 4. Repeat steps 1-3 for the class "Druid" and the class "Bard", querying the API with `{class-name}-features`, and for different levels of "Barbarian". |
 | Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level. |
 | For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9) |
 
@@ -121,8 +121,8 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| Spells must be sorted by their spell level |
-| Under spell level, spells must be in alphabetical order |
+| Under the "Spell Level" header, all spells for the chosen level and class must be listed and  must be listed in alphabetical order. | 1. Iterate through the level-up process with the class "Druid" and the level "20". <br> 2. Verify that there is a "Spell Level" header at the top of the page. <br> 3. Query the DnD 5e API for `druid-spells` and verify that the text displayed on the application is the same as the text stored in the API. <br> 4. Go to the [Roll 20 page for Druid](https://roll20.net/compendium/dnd5e/Classes:Druid#content) and verify that all spells present correspond with the chosen class and level. <br> 4. Repeat steps 1-3 for the class "Bard" for the level "1", except use `bard-spells` for the API query. |
+| Spells must be sorted by their spell level in ascending order. | 
 
 
 
