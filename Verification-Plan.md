@@ -39,18 +39,19 @@ Other team members will then verify the components by performing specified tests
 
 | Requirements | Verification |
 | ------------ | -----------  |
-| <ul><li> Steps must be ordered as follows: <ul> <li> Simple Increases </li> <li> Increase Hit Points</li> <li> Increase Proficiency </li></ul> 
-<ul><li>Features<li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> Magic <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul></td> |  1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> NOTE: There is no consistent format for these Steps to which output for different class iterations can be accurately compared, but the title for each Step across respective classes will always be the same. <br>  |
+| <ul><li> Steps must be ordered as follows: <ul> <li> Simple Increases </li> <li> Increase Hit Points</li> <li> Increase Proficiency </li></ul> <ul><li>Features<li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> Magic <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul></td> |  1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> NOTE: There is no consistent format for these Steps to which output for different class iterations can be accurately compared, but the title for each Step across respective classes will always be the same. <br>  |
 
 
 ### General Design
 
  * [Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up proces. |
 | On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points) |
 [Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | There must be a next button at the bottom right section of the page. | 1. Begin the level-up process with the class "Barbarian" and the level "1". <br> 2. Iterate through the level up process for "Barbarian", level "1". 3. Verify that there is a back button at the bottom right section for every page throughout the level-up process. <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20".|
@@ -72,17 +73,21 @@ Other team members will then verify the components by performing specified tests
 | Users must be see a visual representation of the correct dice type for their character class (Fighter: illustration of a 10-sided dice) |
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 |
 
 # Features
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes. | 1. Select "Barbarian" for the class, level "1" for the level and iterate through the level-up process to Step 3. <br> 2. Open the DnD 5e API, query `barbarian-features` and verify that the displayed text is the same as the JSON text stored in the API. <br> 3. Go to the [Roll 20 page for Barbarian](https://roll20.net/compendium/dnd5e/Classes:Fighter#content) and verify that the features stored are correct. <br> 4. Repeat steps 1-3 for the class "Druid" and the class "Bard", querying the API with `{class-name}-features`, and for different levels of "Barbarian". |
 | Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level. |
 | For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9) |
+
 ### Organization
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | Each Feature must have its own Step. |
@@ -93,6 +98,7 @@ Other team members will then verify the components by performing specified tests
 
 
 # Magic
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | If a character is gaining magic, or spellcasting, the Spell Steps must show their Spell Save Difficulty Class and their Spell Attack Modifier. |
@@ -109,6 +115,7 @@ Other team members will then verify the components by performing specified tests
 
 
 # [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | Users must be given a visual indication that level-up is complete, with a message that contains the user's name and class. (“Congratulations! You are now a Level 5 Wizard”) | **1**. Iterate through the level-up process for the class "Barbarian" and the level "1". <br> **2**. Verify that the text displayed on the screen is "Congratulations! You are now a Level 1 Barbarian!" |
