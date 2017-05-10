@@ -82,7 +82,7 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 |
+| Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels). | 1. Iterate through the level-up process for the class "Barbarian" for the level "1". <br> 2. Verify that there is no Step that instructs the user to increase their proficiency at any point in the step ordering. <br> 3. For levels 5, 9, 13, and 17, verify that the Proficiency Bonus step occurs at the correct place in the step ordering. <br> 4. For levels 5, 9, 13, and 17, verify that the Proficiency Bonus suggested increases by 1 for each case, respectively. <br> 5. Repeat steps 1-4 for the class "Druid". |
 
 # Features
 
