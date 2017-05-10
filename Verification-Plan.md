@@ -4,7 +4,10 @@ This document details the tests that will be performed in order to verify that t
 ## General Process
 Verifications will be completed manually through human interaction with the application and its components, after each an implementation for each requirement has been attempted. 
 
-Initial verification tests will be performed for the application's respective components by the person to which they are assigned. Other team members will be notified when this is complete through Facebook. 
+Initial verification tests will be performed for the application's respective components by the person to which they are assigned. Other team members will be notified when this is complete through Facebook.
+
+The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively.
+ 
 Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner and inform the team of the results of these tests by a weekly meeting (Monday or Friday). 
 
 
