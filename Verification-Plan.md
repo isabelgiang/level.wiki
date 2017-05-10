@@ -96,8 +96,8 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| Each Feature must have its own Step. |
-| If a Feature has functions that are separate (in the sense that their functionality is not related to each other), this separation will be visually indicated by breaking up the container that hods the feature into multiple Steps. |
+| Each Feature must have its own Step. | 1. Iterate through the level-up process for the class "Barbarian" and the level "1." <br> 2. Verify that all features for the class "Barbarian" and the level "1" are present in the step ordering. <br> 3. Verify that that each feature is is designated with the "Step {N}" heading, N representing the number in the order, at the top of each page. <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20", verifying that the magic-related features (Increase Spell Slots, Learn Spells, Cantrips, Incantations) meet the aforementioned conditions. |
+|  Separation will be visually indicated by breaking up the container that holds the feature into multiple pages. |  1. Iterate through the level-up process for the class "Barbarian" and the level "1." <br> 2. Verify that all features for the class "Barbarian" and the level "1" are present in the step ordering. <br> 2. Verify that that each feature that has a designated Step heading has its own page, and is not contained in any pages for other Steps and does not contain any other Steps. <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20", verifying that the magic-related features (Increase Spell Slots, Learn Spells, Cantrips, Incantations) are present. |
 
 ### Formatting 
 
