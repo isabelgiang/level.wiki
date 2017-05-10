@@ -6,7 +6,9 @@ Verifications will be completed manually through human interaction with the appl
 
 Initial verification tests will be performed for the application's respective components by the person to which they are assigned. Other team members will be notified when this is complete through Facebook.
 
-The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively. Using the "Bard" class and mid-level inputs will be utilized for each verification test if time allows, or if the functionality of a particular function or component is highly dependent on the robust input of class or level.
+The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively, and, as test cases, represent the full scope for generalized level-up features. 
+
+Using the "Bard" class, mid-level inputs will be utilized for each verification test if time allows, if the functionality of a particular function or component is highly dependent on the robust input of class or level or if it is otherwise necessitated by the feature in question. 
  
 Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner and inform the team of the results of these tests by a weekly meeting (Monday or Friday). 
 
