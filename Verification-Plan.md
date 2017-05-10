@@ -98,13 +98,11 @@ Other team members will then verify the components by performing specified tests
 | ----------- | ------------ |
 | Each Feature must have its own Step. | 1. Iterate through the level-up process for the class "Barbarian" and the level "1." <br> 2. Verify that all features for the class "Barbarian" and the level "1" are present in the step ordering. <br> 3. Verify that that each feature is is designated with the "Step {N}" heading, N representing the number in the order, at the top of each page. <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20", verifying that the magic-related features (Increase Spell Slots, Learn Spells, Cantrips, Incantations) meet the aforementioned conditions. |
 |  Separation will be visually indicated by breaking up the container that holds the feature into multiple pages. |  1. Iterate through the level-up process for the class "Barbarian" and the level "1." <br> 2. Verify that all features for the class "Barbarian" and the level "1" are present in the step ordering. <br> 2. Verify that that each feature that has a designated Step heading has its own page, and is not contained in any pages for other Steps and does not contain any other Steps. <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20", verifying that the magic-related features (Increase Spell Slots, Learn Spells, Cantrips, Incantations) are present. |
+| If a Feature includes displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must indicate their choices on Level's interface | 1. Iterate through the level-up process with the class "Barbarian" and the level "1". <br> 2. Verify that for all features that require making choice during the level-up process (i.e, Action Features, Enhance Features, Shape Features, Update Features, Increase Spell Slots, Learn Spells, Cantrips, Incantations) have bulleted lists for their lists of spells and feature choices. 3. Repeat steps 1-2 for the class "Druid" and the level "20" to verify Increase Spell Slots and Learn Spells, Cantrips, Incantations. <br> |
 
-### Formatting 
 
-| Requirement | Verification |
-| ----------- | ------------ |
-| If a Feature includes displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must indicate their choices on Level's interface |
-| If Feature choices are long (too many and/or too lengthy to fit comfortably on a mobile web page), choices must be labeled, included description must be removed entirely, then be expandable in a Reference Pop-Up Window for full detail. |
+
+
 
 
 # Magic
