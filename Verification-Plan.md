@@ -10,7 +10,6 @@ The class "Barbarian" and the level "1" will be utilized as a control input to r
  
 Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner and inform the team of the results of these tests by a weekly meeting (Monday or Friday). 
 
-
 # [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 | Requirement | Verification |
@@ -42,7 +41,7 @@ Other team members will then verify the components by performing specified tests
 
 | Requirements | Verification |
 | ------------ | -----------  |
-| <ul><li> Steps must be ordered as follows: <ul> <li> Simple Increases </li> <li> Increase Hit Points</li> <li> Increase Proficiency </li></ul> <ul><li>Features<li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> Magic <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul></td> |  1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> NOTE: There is no consistent format for these Steps to which output for different class iterations can be accurately compared, but the title for each Step across respective classes will always be the same. <br>  |
+| <ul><li> Steps must be ordered as follows: <ul> <li> Simple Increases </li> <li> Increase Hit Points</li> <li> Increase Proficiency </li></ul> <ul><li>Features<li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> Magic <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul></td> |  1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian" and all non-magic-using classes. <br> 3. Verify that the level-up order that the application iterated through for "Barbarian" corresponds with the stored `StepDescription` order for Barbarian's `LevelRecipe`. <br> 4. Repeat steps 1-3, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids and all magic-using classes. <br> NOTE: There is no consistent format for these Steps to which output for different class iterations can be accurately compared, but the title for each Step across respective classes will always be the same. <br>  |
 
 
 ### General Design
@@ -59,7 +58,7 @@ Other team members will then verify the components by performing specified tests
 | Requirement | Verification |
 | ----------- | ------------ |
 | There must be a next button at the bottom right section of the page. | 1. Begin the level-up process with the class "Barbarian" and the level "1". <br> 2. Iterate through the level up process for "Barbarian", level "1". 3. Verify that there is a back button at the bottom right section for every page throughout the level-up process. <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20".|
-| Upon clicking the next button, users must be taken to the next step, unless this step is the last (Step 1 to Step 2 / last step to Completed Page) |
+| Upon clicking the next button, users must be taken to the next step, unless this step is the last (Step 1 to Step 2 / last step to Completed Page) | 1. Begin the level-up process with the class "Barbarian" and the level "1". <br> 2. Iterate through the level up process for "Barbarian", level "1". 3. Verify that the next button correctly . <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20".|
 | There must be a back button at the bottom left section of the page |
 | Upon clicking the back button, users must be taken to the previous step, unless this step is the first (Step 4 to Step 3 / Step 1 to Homepage) |
 
