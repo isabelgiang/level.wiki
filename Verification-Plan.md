@@ -50,6 +50,7 @@ Other team members will then verify the components by performing specified tests
 | ----------- | ------------ |
 | On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up proces. |
 | On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points) |
+
 [Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
 
 | Requirement | Verification |
@@ -60,6 +61,7 @@ Other team members will then verify the components by performing specified tests
 | Upon clicking the back button, users must be taken to the previous step, unless this step is the first (Step 4 to Step 3 / Step 1 to Homepage) |
 
  [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
+
 | Requirement | Verification |
 | ----------- | ------------ |
 | There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level. | 
@@ -92,7 +94,11 @@ Other team members will then verify the components by performing specified tests
 | ----------- | ------------ |
 | Each Feature must have its own Step. |
 | If a Feature has functions that are separate (in the sense that their functionality is not related to each other), this separation will be visually indicated by breaking up the container that hods the feature into multiple Steps. |
+
 ### Formatting 
+
+| Requirement | Verification |
+| ----------- | ------------ |
 | If a Feature includes displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must indicate their choices on Level's interface |
 | If Feature choices are long (too many and/or too lengthy to fit comfortably on a mobile web page), choices must be labeled, included description must be removed entirely, then be expandable in a Reference Pop-Up Window for full detail. |
 
