@@ -51,7 +51,6 @@ Other team members will then verify the components by performing specified tests
   <tr>
     <tr> 1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> NOTE: There is no consistent format for these Steps to which output for different class iterations can be accurately compared, but the title for each Step across respective classes will always be the same. <br> </tr>
   </tr>
-  </tr>
 </table>
 
 ### General Design
