@@ -9,10 +9,11 @@ Initial verification tests will be performed for the application's respective co
 
 Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner and inform the team of the results of these tests by a weekly meeting (Monday or Friday). 
 
-In general, if there are no delays or setbacks, verification for all components of the Barbarian class will be completed by May 19. The owners of each respective component will test components individually by the corresponding deadline (i.e, individual testing for Barbarian is complete on May 10), then components will be tested by all team members by the following week. Components will be tested for all classes by May 26. 
+In general, if there are no delays or setbacks, verification for all components of the Barbarian class will be completed by May 19. The owners of each respective component will test components individually by the corresponding deadline (i.e, individual testing for Barbarian is complete on May 10), then components will be tested by all team members by the following week. Components will be tested to the completeness of this specification for all classes by June 2.
+
 
 ### Controlled Input
-The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively, and, as test cases, represent the full scope for generalized level-up features. 
+The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface from page to page without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively, and, as test cases, represent the full scope for generalized level-up features. 
 
 Using the "Bard" class, mid-level inputs will be utilized for each verification test if time allows, if the functionality of a particular function or component is highly dependent on the robust input of class or level or if it is otherwise necessitated by the feature in question. 
  
