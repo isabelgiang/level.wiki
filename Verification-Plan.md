@@ -43,15 +43,11 @@ Other team members will then verify the components by performing specified tests
     <td> Verification </td>
   </tr>
   <tr>
-    <td> This is some text </td>
-    <td> This is some somewhat longer block of text </td>
-    <td> <ul><li> Steps must be ordered as follows: <ul><li> [are links working anymore](www.google.com) [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases) </li><li> [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)</li> <li> [ Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable) </li> <li> [Class Specific](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#class-specific-increases) (when applicable [Barbarian, Monk, Rogue, Sorcerer]) </li></ul> <ul><li>[Features](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#features) <li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> [Magic](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#magic) <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul>   </td>
+    <td> <ul><li> Steps must be ordered as follows: <ul> <li>[are links working anymore](www.google.com) [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases) </li> <li> [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)</li> <li> [ Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable) </li><li> [Class Specific](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#class-specific-increases) (when applicable [Barbarian, Monk, Rogue, Sorcerer]) </li></ul> 
+<ul><li>[Features](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#features) <li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> [Magic](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#magic) <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul></td>
+    <td> 1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> </td>
   </tr>
 </table>
-
-
-     <tr> 1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> </tr> 
-</tr>
 
 ### General Design
 | Requirement | Verification |
