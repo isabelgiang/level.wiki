@@ -9,21 +9,16 @@ Other team members will then verify the components by performing specified tests
 
 
 # [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
+### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users CAN NOT make accounts, and their data WILL NOT be recorded or stored |
-| All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook |
-| Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition) |
-
-### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the class for their search query  
-* Users must be able to deselect the class for their search query
-* Available classes must be sorted in increasing alphabetical order
-
+| Users must be able to find and select the class for their search query in the drop-down menu for class selection. | 1. Click on the drop-down menu. </br> 2. Click on the class "Barbarian". </br> 3. Verify that the text displayed in the drop-down menu now shows "Barbarian". </br> 4. Verify that the stored class name in `stepClass` in `stepDescription` is "Barbarian". </br> 5. Repeat steps 1-4 for the classes "Druid" and "Bard." |
+| Users must be able to deselect the class for their search query in the drop-down menu for class selection. |
+| Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. |
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the level for their search query 
-* Users must be able to deselect the level for their search query
-* Levels must be sorted in ascending order
+| Users must be able to find and select the level for their search query |
+| Users must be able to deselect the level for their search query |
+| Levels must be sorted in ascending order |
 
 ### Search Start
 * Users must be able to begin the level-up process in some way
