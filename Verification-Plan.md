@@ -12,7 +12,7 @@ Other team members will then verify the components by performing specified tests
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users must be able to find and select the class for their search query in the drop-down menu for class selection. | 1. Click on the drop-down menu. </br> 2. Click on the class "Barbarian". </br> 3. Verify that the text displayed in the drop-down menu now shows "Barbarian". </br> 4. Verify that the stored class name in `stepClass` in `stepDescription` is "Barbarian". </br> 5. Repeat steps 1-4 for the classes "Druid" and "Bard." |
+| Users must be able to find and select the class for their search query in the drop-down menu for class selection. | 1. Click on the drop-down menu. <br> 2. Click on the class "Barbarian". <br> 3. Verify that the text displayed in the drop-down menu now shows "Barbarian". <br> 4. Verify that the stored class name in `stepClass` in `stepDescription` is "Barbarian". <br> 5. Repeat steps 1-4 for the classes "Druid" and "Bard." |
 | Users must be able to deselect the class for their search query in the drop-down menu for class selection. |
 | Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. |
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
