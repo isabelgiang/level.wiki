@@ -7,8 +7,6 @@ Initial verification tests will be performed for the application's respective co
 Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner. 
 
 
-**When**: Verifications will be tested before each commit. Additionally, when a component is completely done, the person responsible should alert the team by sending a message on our *#general* channel on Slack, after which each team member will verify the requirements for that component. This system will ideally ensure that all requirements have been verified for a component.
-
 # [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 
 * Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
