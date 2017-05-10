@@ -12,15 +12,16 @@ Other team members will then verify the components by performing specified tests
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users must be able to find and select the class for their search query in the drop-down menu for class selection. | 1. Click on the drop-down menu. <br> 2. If a textbox expands from the drop-down menu and displays class names, click on the class "Barbarian". <br> 3. Verify that the text displayed in the drop-down menu now shows "Barbarian". <br> 4. Verify that the stored class name in `stepClass` in `stepDescription` is "Barbarian". <br> 5. Repeat steps 1-4 for the classes "Druid" and "Bard." |
-| Users must be able to deselect the class for their search query in the drop-down menu for class selection. | 1. Verify that the class "Barbarian" has been selected through the aforementioned process. <br> 2. Click on the drop-down menu. <br> 3. Click on the class "Barbarian". <br> 3. Verify that there is no text displayed in the drop-down menu text box. <br> 4. Verify that that the stored class name in `stepClass` in `stepDescription` is now null. <br> |
+| Users must be able to find and select the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed. | 1. Click on the drop-down menu. <br> 2. If a textbox expands from the drop-down menu and displays class names, click on the class "Barbarian". <br> 3. Verify that the text displayed in the drop-down menu now shows "Barbarian". <br> 4. Verify that the stored class name in `stepClass` in `stepDescription` is "Barbarian". <br> 5. Repeat steps 1-4 for the classes "Druid" and "Bard." |
+| Users must be able to deselect the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed. | 1. Verify that the class "Barbarian" has been selected through the aforementioned process. <br> 2. Click on the drop-down menu. <br> 3. Click on the class "Barbarian". <br> 3. Verify that there is no text displayed in the drop-down menu text box. <br> 4. Verify that that the stored class name in `stepClass` in `stepDescription` is now null. <br> |
 | Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. | 1. Click on the drop-down menu. <br> 2. Verify that the classes are displayed in the textbox in the order: "Barbarian", "Bard", "Druid". <br> |
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users must be able to find and select the level for their search query |
-| Users must be able to deselect the level for their search query |
-| Levels must be sorted in ascending order |
+| Users must be able to find and select a level from 1 - 20 for their search query in the drop-down menu for levels, and have visual indication that this has been completed. | 1. Click on the drop-down menu. <br> 2. Verify that the numbers 1-20 are displayed. 2. Click on the number "1". <br> 3. Verify that the text displayed in the drop-down menu now shows "1". <br> 4. Verify that the stored level name in `stepLevel` in `stepDescription` is "1". <br> 5. Repeat steps 1-4 for the levels 2, 7, and 20. |
+| Users must be able to deselect the level for their search query in the drop-down menu for levels, and have visual indication that this has been completed. | 1. Verify that the level "1" has been selected through the aforementioned process. <br> 2. Click on the drop-down menu. <br> 3. Click on the level "1". <br> 3. Verify that there is no text displayed in the drop-down menu text box. <br> 4. Verify that that the stored class name in `stepLevel` in `stepDescription` is now null. <br> |
+| Levels must be sorted in ascending order. |
+
 
 ### Search Start
 | Requirement | Verification |
