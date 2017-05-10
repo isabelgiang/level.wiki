@@ -37,20 +37,23 @@ Other team members will then verify the components by performing specified tests
 
 ### Organization
 
-<table width="300">
+<table width="500">
   <tr> 
     <td> Requirements </td>
   </tr>
+
   <tr>
     <td> <ul><li> Steps must be ordered as follows: <ul> <li> Simple Increases </li> <li> Increase Hit Points</li> <li> Increase Proficiency </li></ul> 
 <ul><li>Features<li> Action Features (when applicable) </li><li> Enhance Features (when applicable) </li><li> Shape Features (when applicable) </li><li> Update Features (when applicable) </li> </ul><ul><li> Magic <li> Increase Spell Slots (when applicable) </li> <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul></td>
   </tr>
+
   <tr> 
     <td> Verification </td>
   </tr>
+
   <tr>
     <tr> 1. Select the class "Barbarian" and the level "1" and iterate through the level-up process. <br> 2. Verify that each page is in the correct order listed above up to "Update Features", which is the last step for "Barbarian." <br> 3. Repeat steps 1-2, except for the class "Druid" and the level "20" and verify that each page is in the correct order up to "Learn Spells, Cantrips, Incantations" which is the last step in the level-up process for Druids. <br> NOTE: There is no consistent format for these Steps to which output for different class iterations can be accurately compared, but the title for each Step across respective classes will always be the same. <br> </tr>
-  </tr>
+    </tr>
 </table>
 
 ### General Design
