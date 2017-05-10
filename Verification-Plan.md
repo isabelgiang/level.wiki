@@ -121,8 +121,8 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| Under the "Spell Level" header, all spells for the chosen level and class must be listed and  must be listed in alphabetical order. | 1. Iterate through the level-up process with the class "Druid" and the level "20". <br> 2. Verify that there is a "Spell Level" header at the top of the page. <br> 3. Query the DnD 5e API for `druid-spells` and verify that the text displayed on the application is the same as the text stored in the API. <br> 4. Go to the [Roll 20 page for Druid](https://roll20.net/compendium/dnd5e/Classes:Druid#content) and verify that all spells present correspond with the chosen class and level. <br> 4. Repeat steps 1-3 for the class "Bard" for the level "1", except use `bard-spells` for the API query. |
-| Spells must be sorted by their spell level in ascending order. | 
+| Under the "Spell Level" header, all spells for the chosen level and class must be listed and must be listed in alphabetical order. | 1. Iterate through the level-up process with the class "Druid" and the level "20". <br> 2. Verify that there is a "Spell Level" header at the top of the page. <br> 3. Query the DnD 5e API for `druid-spells` and verify that the text displayed on the application is the same as the text stored in the API. <br> 4. Go to the [Roll 20 page for Druid](https://roll20.net/compendium/dnd5e/Classes:Druid#content) and verify that all spells present correspond with the chosen class and level. <br> 5. Verify that all spells are listed alphabetically. <br> 4. Repeat steps 1-3 for the class "Bard" for the level "1", except use `bard-spells` for the API query. |
+| Spells must be sorted by their spell level in ascending order (with the prior mentioned alphabetical order taking precendent). | 1. Verify that the spells listed are correct for the class `Druid` and the level `20` based on the aforementioned process. <br> 2. Verify that the spells are listed in ascending order (1, 2, 3, ... 20) after being sorted alphabetically. |
 
 
 
