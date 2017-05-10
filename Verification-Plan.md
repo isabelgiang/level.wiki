@@ -6,7 +6,7 @@ Verifications will be completed manually through human interaction with the appl
 
 Initial verification tests will be performed for the application's respective components by the person to which they are assigned. Other team members will be notified when this is complete through Facebook.
 
-The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively.
+The class "Barbarian" and the level "1" will be utilized as a control input to reliably compare the rendered interface without the possible concern of changes in class causing inconsistent output. The class "Druid" and the level "20" will be utilized as a control input for magic-related features and steps as "Barbarian" is not a class that learns spells. "1" and "20" are utilized to test the constraints of Level's DnD level accommodation as those are the minimum and maximum levels, respectively. Using the "Bard" class and mid-level inputs will be utilized for each verification test if time allows, or if the functionality of a particular function or component is highly dependent on the robust input of class or level.
  
 Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner and inform the team of the results of these tests by a weekly meeting (Monday or Friday). 
 
@@ -51,8 +51,8 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up proces. |
-| On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points) |
+| On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up process. | 1. Iterate through the level-up process for the class "Barbarian" and the level "1". <br> 2. Verify that the class "Barbarian" and the level "1" are displayed in a header at the top of every Step page. | 
+| On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points) | 
 
 [Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
 
