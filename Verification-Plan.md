@@ -75,8 +75,8 @@ Other team members will then verify the components by performing specified tests
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
 | Requirement | Verification |
 | ----------- | ------------ |
-| User's must be provided with correct, simple Hit Die instructions  (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier) |
-| Users must be see a visual representation of the correct dice type for their character class (Fighter: illustration of a 10-sided dice) |
+| User's must be provided with correct, simple Hit Die instructions  (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier) | 1. Iterate through through the level-up process for the class "Barbarian", level "1" and stop at Step 1. <br> 2. Verify that that Step 1 is the Increase Hit Points step - namely, that it provides the users with instructions to increase their hit points by asking them to roll a die and add their constitution modifier. 3. Go to the [Roll 20 page for Barbarian](https://roll20.net/compendium/dnd5e/Classes:Barbarian#content) and verify that the die listed and the hit point modifier is correct for the class "Barbarian" and the level "1". <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20". |
+| Users must be see a visual representation of the correct dice type for their character class (Fighter: illustration of a 10-sided dice) | 1. Iterate through the level-up process for the class "Barbarian" and the level "1" until Step 1. 2. Verify that the die listed for the user to utilize for their hit points is the correct one for "Barbarian" with the aforementioned process. <br> 3. Verify that the picture used to represent the listed die is correct by comparing the die with other dice on Google Images. <br> |
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
 
