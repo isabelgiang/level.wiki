@@ -114,7 +114,10 @@ Other team members will then verify the components by performing specified tests
 | All possible spells must be shown, for their class and level (only from the Player’s Handbook) |
 | Spells must be expandable to show detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook |
 | Once expanded to the Spell page, users must be able to return to the previous Step page with a back button.
-### Organization |
+### Organization 
+
+| Requirement | Verification |
+| ----------- | ------------ |
 | Spells must be sorted by their spell level |
 | Under spell level, spells must be in alphabetical order |
 
