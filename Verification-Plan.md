@@ -48,14 +48,14 @@ Other team members will then verify the components by performing specified tests
 
 ### General Design
 
- * [Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
+[Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
 
 | Requirement | Verification |
 | ----------- | ------------ |
 | On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up process. | 1. Iterate through the level-up process for the class "Barbarian" and the level "1". <br> 2. Verify that the class "Barbarian" and the level "1" are displayed in a header at the top of every Step page. | 
 | On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points) | 1. Iterate through the level-up process for the class "Barbarian" and the level "1". <br> 2. Verify that each Step has a "Step {N}" heading, with N indicating the placement in the step ordering. <br> 3. Verify that each Step has a title. Verify that this title corresponds to a feature title (i.e, "Increase Hit Points"). <br> 4. Verify with a novice Dungeons & Dragons player that the instructions listed for the Step are sufficient to understand the purpose and function of the Step. <br> 5. Repeat steps 1-4 with an expert Dungeons & Dragons player. <br> |
 
-[Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
+ [Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
 
 | Requirement | Verification |
 | ----------- | ------------ |
@@ -76,7 +76,7 @@ Other team members will then verify the components by performing specified tests
 | Requirement | Verification |
 | ----------- | ------------ |
 | User's must be provided with correct, simple Hit Die instructions  (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier) | 1. Iterate through through the level-up process for the class "Barbarian", level "1" and stop at Step 1. <br> 2. Verify that that Step 1 is the Increase Hit Points step - namely, that it provides the users with instructions to increase their hit points by asking them to roll a die and add their constitution modifier. 3. Go to the [Roll 20 page for Barbarian](https://roll20.net/compendium/dnd5e/Classes:Barbarian#content) and verify that the die listed and the hit point modifier is correct for the class "Barbarian" and the level "1". <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20". |
-| Users must be see a visual representation of the correct dice type for their character class (Fighter: illustration of a 10-sided dice) | 1. Iterate through the level-up process for the class "Barbarian" and the level "1" until Step 1. 2. Verify that the die listed for the user to utilize for their hit points is the correct one for "Barbarian" with the aforementioned process. <br> 3. Verify that the picture used to represent the listed die is correct by comparing the die with other dice on Google Images[https://www.google.com/search?q=1d10+die&source=lnms&tbm=isch&sa=X&ved=0ahUKEwizvvLkrebTAhUK7mMKHYaWBBEQ_AUIBigB&biw=1536&bih=735]. If results are inconsistent, consult detailed Dungeons & Dragons online resources such as [Easy Roller Dice](https://easyrollerdice.com/blogs/rpg/dd-dice). <br> |
+| Users must be see a visual representation of the correct dice type for their character class (Fighter: illustration of a 10-sided dice) | 1. Iterate through the level-up process for the class "Barbarian" and the level "1" until Step 1. 2. Verify that the die listed for the user to utilize for their hit points is the correct one for "Barbarian" with the aforementioned process. <br> 3. Verify that the picture used to represent the listed die is correct by comparing the die with other dice on (Google Images)[https://www.google.com/search?q=1d10+die&source=lnms&tbm=isch&sa=X&ved=0ahUKEwizvvLkrebTAhUK7mMKHYaWBBEQ_AUIBigB&biw=1536&bih=735]. If results are inconsistent, consult detailed Dungeons & Dragons online resources such as [Easy Roller Dice](https://easyrollerdice.com/blogs/rpg/dd-dice). <br> |
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
 
@@ -111,13 +111,14 @@ Other team members will then verify the components by performing specified tests
 
 | Requirement | Verification |
 | ----------- | ------------ |
-| If a character is gaining magic, or spellcasting, the Spell Steps must show their Spell Save Difficulty Class and their Spell Attack Modifier. |
-| Users must be informed as to which spell slots they have just gained, and have the ability to see what their total spell slots are. |
+| If a character is gaining magic, or spellcasting, the Spell Steps must show their Spell Save Difficulty Class and their Spell Attack Modifier at the top of the page. | 1. Iterate through the level-up process for the class "Bard" and the level "1" until the Increase Spell Slots Step is reached. <br> 2. Verify that the Spell Save Difficulty Class and the Spell Attack Modifier are listed at the top of the page. <br> 3. Verify that the Spell Save Difficulty Class and the Spell Attack Modifier are listed at the page for the Learn Spells, Cantrips, Incantations feature. <br> 4. Repeat steps 1-3 for the "Druid" class and the level "20". |
+| Users must be informed as to which spell slots they have just gained, and be able to view their total spell slots are for the given class and level. | 1. Iterate through the level-up process for the class "Bard" and the level "1" until the Increase Spell Slots Step is reached. <br> 2. Verify that that the Spell Slots page contains a list of spell slots. <br> 3. Go the the [Bard Roll 20 page](https://roll20.net/compendium/dnd5e/Classes:Bard#content) and verify that the lists spell slots is correct for the class "Bard" and the level "1". <br> 4. Repeat steps 1-3 for the class "Druid" and the level "20". |
 | Users must be informed as to how many spells they are able to learn |
 | If the user’s character has the feature to replace existing spell, they must be prompted that they have that option. |
 | All possible spells must be shown, for their class and level (only from the Player’s Handbook) |
 | Spells must be expandable to show detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook |
-| Once expanded to the Spell page, users must be able to return to the previous Step page with a back button.
+| Once expanded to the Spell page, users must be able to return to the previous Step page with a back button. | 1. Verify that the back-button has the correct behavior by using the [aforementioned procedure]([Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)) for verifying the back-button behavior for all Steps. |
+
 ### Organization 
 
 | Requirement | Verification |
