@@ -38,19 +38,19 @@ Other team members will then verify the components by performing specified tests
 ### Organization
 | Requirement | Verification |
 | ----------- | ------------ |
-* Steps must be ordered as follows:
-  * [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases)
-    * [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)
-    * Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable)
-    * [Class Specific](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#class-specific-increases) (when applicable [Barbarian, Monk, Rogue, Sorcerer])
-  * [Features](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#features)
-    * Action Features (when applicable)
-    * Enhance Features (when applicable)
-    * Shape Features (when applicable)
-    * Update Features (when applicable)
-  * [Magic](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#magic)
-    * Increase Spell Slots (when applicable)
-    * Learn Spells, Cantrips, Incantations (when applicable)
+<ul><li> Steps must be ordered as follows:
+  <ul><li> [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases) </li>
+    <li> [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)</li>
+    <li> Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (when applicable) </li>
+    <li> [Class Specific](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#class-specific-increases) (when applicable [Barbarian, Monk, Rogue, Sorcerer]) </li></ul>
+  <ul><li>[Features](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#features)
+    <li> Action Features (when applicable) </li>
+    <li> Enhance Features (when applicable) </li>
+    <li> Shape Features (when applicable) </li>
+    <li> Update Features (when applicable) </li> </ul>
+  <ul><li> [Magic](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#magic)
+    <li> Increase Spell Slots (when applicable) </li>
+    <li> Learn Spells, Cantrips, Incantations (when applicable) </li> </ul>
 
 ### General Design
 | Requirement | Verification |
