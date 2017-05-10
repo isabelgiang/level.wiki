@@ -116,6 +116,6 @@ Other team members will then verify the components by performing specified tests
 # [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 | Requirement | Verification |
 | ----------- | ------------ |
-| Users must be given a visual indication that level-up is complete (“Congratulations! You are now a Level 5 Wizard”) |
-| Users must be able to return to the previous Step page with a back button |
+| Users must be given a visual indication that level-up is complete, with a message that contains the user's name and class. (“Congratulations! You are now a Level 5 Wizard”) | 1. Iterate through the level-up process for the class "Barbarian" and the level "1". <br> 2. Verify that the text displayed on the screen is "Congratulations! You are now a Level 1 Barbarian!" |
+| Users must be able to return to the previous Step page with a back button | 1. Iterate through the level-up process for the class "Barbarian" and the level "1". <br> 2. Verify that the screen displayed is the "Update Features" step, which should be the last Step for Barbarian. <br> 3. Repeat steps 1-2 for the class "Druid" and the level "20", except verify that the last step is "Learn Spells, Cantrips, Incantations", which should be the last Step for Druid. |
 | Users must be able to iterate through the Level process again if desired, via a button on the bottom | 
