@@ -3,15 +3,17 @@
 This document details the tests that will be performed in order to verify that the behavior of our application works to our determined requirements. 
 ## General Process
 Verifications will be completed manually through human interaction with the application and its components, after each an implementation for each requirement has been attempted. 
+
 Initial verification tests will be performed for the application's respective components by the person to which they are assigned. Other team members will be notified when this is complete through Facebook. 
-Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner. 
+Other team members will then verify the components by performing specified tests once the functionality for a component overall is determined to be finished by its owner and inform the team of the results of these tests by a weekly meeting (Monday or Friday). 
 
 
 # [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
-
-* Users CAN NOT make accounts, and their data WILL NOT be recorded or stored
-* All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
-* Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition)
+| Requirement | Verification |
+| ----------- | ------------ |
+| Users CAN NOT make accounts, and their data WILL NOT be recorded or stored |
+| All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook |
+| Users must be provided a clear and concise instructions for how to follow the prescribed leveling up process, which must be broken into the manageable elements already separated in the book (D&D Player’s Handbook 5th Edition) |
 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query  
