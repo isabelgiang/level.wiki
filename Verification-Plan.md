@@ -16,11 +16,15 @@ Other team members will then verify the components by performing specified tests
 | Users must be able to deselect the class for their search query in the drop-down menu for class selection. |
 | Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. |
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
+| Requirement | Verification |
+| ----------- | ------------ |
 | Users must be able to find and select the level for their search query |
 | Users must be able to deselect the level for their search query |
 | Levels must be sorted in ascending order |
 
 ### Search Start
+| Requirement | Verification |
+| ----------- | ------------ |
 * Users must be able to begin the level-up process in some way
 * Users must only be able to navigate to the a new page if both class and level have been selected  
 
@@ -30,7 +34,8 @@ Other team members will then verify the components by performing specified tests
 ## Step Overview
 
 ### Organization
-
+| Requirement | Verification |
+| ----------- | ------------ |
 * Steps must be ordered as follows:
   * [Simple Increases](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#simple-increases)
     * [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points)
@@ -46,35 +51,39 @@ Other team members will then verify the components by performing specified tests
     * Learn Spells, Cantrips, Incantations (when applicable)
 
 ### General Design
+| Requirement | Verification |
+| ----------- | ------------ |
  * [Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
    * On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up proces.
    * On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points)
+| Requirement | Verification |
+| ----------- | ------------ |
  * [Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
    * There must be a next button at the bottom right section of the page
    * Upon clicking the next button, users must be taken to the next step, unless this step is the last (Step 1 to Step 2 / last step to Completed Page)
    * There must be a back button at the bottom left section of the page
    * Upon clicking the back button, users must be taken to the previous step, unless this step is the first (Step 4 to Step 3 / Step 1 to Homepage)
+| Requirement | Verification |
+| ----------- | ------------ |
  * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
    * There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level.
 
 # Simple Increases 
-
+| Requirement | Verification |
+| ----------- | ------------ |
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
  * User's must be provided with correct, simple Hit Die instructions
  * (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier)
  * Users must be see a visual representation of the correct dice type for their character class 
    (Fighter: illustration of a 10-sided dice)
-
+| Requirement | Verification |
+| ----------- | ------------ |
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
  * Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17
 
-### Class Specific Increases
- * Barbarians must be provided with a specific Step to increase Rage and/or Rage Damage at Levels specified by the rules
- * Monks must be provided with specific Steps to increase Martial Arts, Ki Points, and Unarmored Movement at Levels specified by the rules
- * Rogues must be provided with a specific Step to increase Sneak Attack at Levels specified by the rules
- * Sorcerers must be provided with a specific Step to increase Sorcery Points at Levels specified by the rules
-
 # Features
+| Requirement | Verification |
+| ----------- | ------------ |
 * Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes.
 * Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level.
 * For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9)
@@ -87,6 +96,8 @@ Other team members will then verify the components by performing specified tests
 
 
 # Magic
+| Requirement | Verification |
+| ----------- | ------------ |
  * If a character is gaining magic, or spellcasting, there must be a prominent region which shows their Spell Save Difficulty Class and their Spell Attack Modifier, with lots of Jargon Keywords
  * Users must be informed as to which spell slots they have just gained, and have the ability to see what their total spell slots are.
  * User's must be informed as to how many spells they are able to learn
@@ -101,6 +112,8 @@ Other team members will then verify the components by performing specified tests
 
 
 # [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
-* Users must be given a visual indication that level-up is complete (“Congratulations! You are now a Level 5 Wizard”)
-* Users must be able to return to the previous Step page with a back button
-* Users must be able to iterate through the Level process again if desired, via a button on the bottom
+| Requirement | Verification |
+| ----------- | ------------ |
+| Users must be given a visual indication that level-up is complete (“Congratulations! You are now a Level 5 Wizard”) |
+| Users must be able to return to the previous Step page with a back button |
+| Users must be able to iterate through the Level process again if desired, via a button on the bottom | 
