@@ -6,24 +6,22 @@
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 * Users must be able to determine the purpose and scope of Level - particularly that it does not support accounts or character data storage.
 * Users must be able to easily determine and distinguish where and how Level and Class queries are made.
+
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to click anywhere on the input form in order to be able to provide input (ex: text box, drop-down menu) 
-* Users must be able to find and select the class for their search query.
-* Users must be able to deselect the class for their search query.
-* Available classes must be sorted in increasing alphabetical order.
+* Users must be able to find and select the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.Users must be able to click anywhere on the input form in order to be able to provide input (ex: text box, drop-down menu) 
+* Users must be able to deselect the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.
+* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection.
 * The default state of the interface will select "Barbarian" - the first of the Dungeons & Dragons classes in alphabetical order - as a placeholder.
 
 
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the level for their search query.
-* Users must be able to deselect the level for their search query.
-* Levels must be sorted in ascending order. 
-* The default state of the interface will select "Level 1" as a placeholder.
+* Users must be able to find and select a level from 1 - 20 for their search query in the drop-down menu for levels, and have visual indication that this has been completed.* Users must be able to deselect the level for their search query.
+* Users must be able to deselect the level for their search query in the drop-down menu for levels, and have visual indication that this has been completed.
+* Levels must be sorted in ascending order in the drop-down menu for levels.
 
 ### Search Start
-* Users must have a way to choose when to begin the level-up process
-* Users must be able to determine how to begin the level-up process
-* Users must only be able to navigate to the a new page if both class and level have been selected  
+* Users must be able to begin the level-up process by clicking on the "Go" button.
+* Users must only be able to navigate to the a new page if both class and level have been selected
 
 ## [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
 * Users must have a clear understanding of what the different components (container providing information; reference to character sheet) of the reference pop-up window are 
@@ -76,7 +74,7 @@
    (Fighter: illustration of a 10-sided dice)
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
- * At the relevant levels, users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17
+ * Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
  * Users must be able to determine which attributes the proficiency bonus applies to, which is variable depending on class.
 
 ### Class Specific Increases
