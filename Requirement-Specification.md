@@ -40,8 +40,9 @@
 
 ### General Design
  * [Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
-   * On the top of each step page, users must be shown the Class and Level for which they are iterating through a level-up process.
-   * On the top of each step page, users must be shown which Step they are on, both number and title, and the purpose of the Step, in terms of what information it provides (Ex: Step 1, Increase Hit Points)
+   * The user's class and level that were selected at the homepage must be displayed at the top right corner of each Step page. (i.e, "Bard, Level 1")
+   * The page must display the text "Step" along with the number of the Step which indicates its placement in the Step ordering at the top right of the page, below the displayed class and level. (i.e, "Step 1")
+   * The corresponding Step title for the Step in question must be displayed below the text "Step" and the Step number in the top right. (i.e, "Increase Hit Points")
  * [Next and Back Buttons](https://github.com/I461-Bridge/Level/wiki/Design-Specification#next-and-back-button)
    * There must be a next button at the bottom right section of the page
    * Upon clicking the next button, users must be taken to the next step, unless this step is the last (Step 1 to Step 2 / last step to Completed Page)
