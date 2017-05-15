@@ -7,7 +7,7 @@
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.Users must be able to click anywhere on the input form in order to be able to provide input (ex: text box, drop-down menu) 
 * Users must be able to deselect the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.
-* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Barbarian, Bard, Druid)
+* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Bard, Druid, Fighter)
 * The dropdown menu for class selection must be placed in the mid-center of the page above the dropdown menu for level selection.
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a class.
 * As a default state when initially opening the Level application, the text "Select Option" will be displayed in the dropdown menu's text as a placeholder. 
