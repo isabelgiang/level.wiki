@@ -1,35 +1,28 @@
-## General Requirements
-* Users cannot make accounts, and their data will not be recorded or stored
-* All information provided to the users must be correct, or as correct as official sources: Roll20, D&D Player’s Handbook
-* Users must be provided a short and clear instructions for how to follow the prescribed leveling up process, which must be broken into the manageable steps, already separated in the book (D&D Player’s Handbook 5th Edition. These instructions must not be longer than four sentences, and must be understandable by someone who has never played D&D or any other fantasy or combat game before.
-
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
-* Users must be able to determine the purpose and scope of Level - particularly that it does not support accounts or character data storage.
-* Users must be able to easily determine and distinguish where and how Level and Class queries are made.
+* The homepage must display the text "Level" in the top center of the homepage. 
+* The homepage must display the text "Updating D&D 5e Characters Made Easy" below the text "Level" at the top center of the page. 
+* The homepage must have two dropdown menus which represent the interaction through which users can select classes and select levels. 
+* The homepage's "Go button" must change the displayed page to the next page of the application (Step 1 of the level-up process for the given class and level) upon being clicked. 
 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.Users must be able to click anywhere on the input form in order to be able to provide input (ex: text box, drop-down menu) 
 * Users must be able to deselect the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.
-* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection.
-* The default state of the interface will select "Barbarian" - the first of the Dungeons & Dragons classes in alphabetical order - as a placeholder.
+* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Barbarian, Bard, Druid)
+* As a default state when initially opening the Level application, the text "Select Option" will be displayed in the dropdown menu's text.
 
 
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
 * Users must be able to find and select a level from 1 - 20 for their search query in the drop-down menu for levels, and have visual indication that this has been completed.* Users must be able to deselect the level for their search query.
 * Users must be able to deselect the level for their search query in the drop-down menu for levels, and have visual indication that this has been completed.
-* Levels must be sorted in ascending order in the drop-down menu for levels.
+* Available levels must be sorted in ascending order in the drop-down menu for levels. (i.e, 1, 2, 3, 4, 5, ... 20)
+* As a default state when initially opening the Level application, the text "Select Option" will be displayed in the dropdown menu's text.
 
-### Search Start
-* Users must be able to begin the level-up process by clicking on the "Go" button.
-* Users must only be able to navigate to the a new page if both class and level have been selected
+### Go Button
+* Users must only be able to navigate to the a new page if a class or level has been selected in the drop-down menu (if there is a class or level displayed in the text of dropdown menu).
+* The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. 
 
 ## [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
-* Users must have a clear understanding of what the different components (container providing information; reference to character sheet) of the reference pop-up window are 
-* All D&D and Gaming ‘Jargon Keywords’ - in other words, a concept, phrase or word that has a particular meaning or function within the Dungeons & Dragons universe that requires additional contextual information for novices or beginners - must have bold, green font to indicate that it is jargon and be clickable
-* Clicking on jargon words must bring open the reference pop-up window.
-* This window must accurately explain the concept of the jargon word in question
-* This window must explicitly show where the user should look on their own character sheet to understand the jargon word in the context of their character sheet through some kind of visual indication that is easily understandable by the reader.
-* This window must be able to close the Reference Pop-Up Window easily, after which they are returned to the screen from which they originated - where they clicked on the green word, without any changes to their progression through the app, the Level and Class choices that they made, or any other changes that would otherwise modify the displayed information in a way that does not reflect desired behavior.
+
 
 
 
@@ -110,6 +103,8 @@
 
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
+This page indicates 
+
 * Users must be given a visual indication that level-up is complete, and that they have been provided with all of the information necessary to complete a level-up (“Congratulations! You are now a Level 5 Wizard”)
 * Users must be able to return to the previous Step page with a back button
 * Users must be able to return to the Home Page to iterate through the Level-Up process again, if desired 
