@@ -26,7 +26,9 @@
 * The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. 
 
 ## [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
-* 
+* The window must open when the user clicks text that is colored green on any "Step" page in the Level application.
+* The only text that will be colored green are spell names and Feature names.
+* The window must display a description based on the text that is clicked on that is a definition about that text which corresponds with definitions provided by the Dungeons & Dragons 5th Edition handbook for that text. (i.e, green text is "Invisibility", displayed description is "A creature you touch becomes invisible until the spell ends. Anything the target is wearing or carrying is invisible as long as it is on the target’s person. The spell ends for a target that attacks or casts a spell.")
 
 
 
@@ -34,7 +36,7 @@
 
 ### Organization
 * Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Learn Spells, Cantrips, Incantations (for classes that use spells)
-* If a Step is not applicable for the class in question (i.e, class is not a spell user, the current level does not have a proficiency bonus), it must not be displayed in the Step level-up ordering. 
+* If a Step is not applicable for the class in question, it must not be displayed in the Step level-up ordering (i.e, class, like Fighter, is not a spell user, so Increase Spell Slots and Learn Spells, Cantrips and Incantations should not be displayed) 
 
 ### General Design
  * [Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
@@ -57,8 +59,7 @@
    (Fighter: illustration of a 10-sided dice)
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
- * Users must be provided with a Step that instructs them to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
- * Users must be able to determine which attributes the proficiency bonus applies to, which is variable depending on class.
+ * This Step must contain content which instructs the user to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
 ## Choose Features
 * Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes.
 * Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level.
@@ -82,8 +83,6 @@
 
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
-This page indicates 
-
-* Users must be given a visual indication that level-up is complete, and that they have been provided with all of the information necessary to complete a level-up (“Congratulations! You are now a Level 5 Wizard”)
-* Users must be able to return to the previous Step page with a back button
-* Users must be able to return to the Home Page to iterate through the Level-Up process again, if desired 
+* The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”)
+* When the back button is clicked, the user must be able to return to the previous page, which should be the last Step in the level-up process for that specific class-level configuration. 
+* When the "Level-Up" button is clicked, the application must change from the current page to the home page, and the application must be returned to its default state. 
