@@ -54,32 +54,33 @@
 ## Step-Specific Requirements
 
 ### [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Design-Specification#increase-hit-points)
- * User's must be provided with correct, simple Hit Die instructions that give a clear indication of what they must to do calculate Hit Points for their character 
-   (Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier)
- * Users must be see a visual representation of the correct dice type for their character class 
+ * The page must display text that represent instructions on how to calculate Hit Points using a Hit Die and the constitution modifier (i.e, Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier)
+ * The page must display instructions that correspond with the appropriate Hit Point instructions the class and level that the user selected, and no other class.
+ * The page must display an image of the correct dice type for their character class.
    (Fighter: illustration of a 10-sided dice)
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
- * This Step must contain content which instructs the user to increase their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
-## Choose Features
-* Users must be provided with all the features for their Level & Class, and the features for no other Levels and/or Classes.
-* Users must be provided with Steps that provide instructions on how to add new or adjust old features for their character, as specified by the rules for each specific Class and Level.
-* For updating existing Features, users must be shown the correct information for the given level and class. (Change Song of Rest from 1d6 at Level 2 to 1d8 at Level 9)
-### Organization
- * Each Feature must have its own Step, which must be indicated by page separation. 
- * If a Feature has functions that are separate (in the sense that their functionality is not related to each other), this separation will be visually indicated by breaking up the container that hods the feature into multiple Steps.
-### Formatting 
- * If a Feature includes displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must select choices on Level's interface.
+ * The page must display instructions directing the user to change their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
+ * The Proficiency Step page must not display for at levels that are not Level 5, Level 9, Level 13 and Level 17. 
+### Features
+ * Each Feature must have its own Step, which must be indicated by each Feature being displayed on its own page. 
+ * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes.
+ * If a Feature has functions that are separate (in the sense that their functionality is not related to or dependent on each other), this separation will be visually indicated by breaking up the container that hods the feature into multiple Steps.
+ * If a Feature involves displaying a list, each choice available must be expandable using the Reference Pop-Up Window.
+ * If a Feature involves displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must select choices on Level's interface.
+ * If a Feature involves displaying a list, each choice must be sorted in alphabetical order.
 
-## Magic
- * Users must be informed as to which spell slots they have just gained, and have the ability to see what their total spell slots are.
- * User's must be informed as to how many spells they are able to learn
- * If the user’s character has the feature to replace existing spell, they must be prompted that they have that option.
- * All possible spells must be shown, for their class and level (only from the Player’s Handbook)
- * Spells must be expandable to show detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook
- * Once expanded to the Spell page, users must be able to return to the previous Step page with a back button.
-### Organization
- * Spells must be sorted ascending by their spell level, then by alphabetical order, with the spell level sort taking precedence 
+### Magic 
+* All Spell Steps must show their Spell Save Difficulty Class and their Spell Attack Modifier at the top of the page.
+
+### Increase Spell Slots
+ * The page must display the number of spell slots that have been gained, and the cumulative total number of spells slots gained (in other words, the total number of spell slots that the user should have overall)
+
+### Learn Spells, Cantrips, Incantations
+ * The Spell List for the Learn Spells, Cantrips and Incantations Step must list detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
+ * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, [**##NOTE##** IS THIS CALLED SOMETHING SPECIFIC] there must be text displayed on the page instructing the user to do so and how. 
+ * Under the "Spell Level" header, all spells for the chosen level and class must be listed.
+ * Spells must be sorted ascending by their spell level, then by alphabetical order, with the spell level sort taking precedence. 
 
 
 
