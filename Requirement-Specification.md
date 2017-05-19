@@ -1,4 +1,4 @@
-All requirements marked as *Stretch* are not mandatory for release.
+All requirements marked as **Stretch** are not mandatory for release.
 
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 * The homepage must display the text "Level" in the top center of the homepage. 
@@ -54,7 +54,7 @@ All requirements marked as *Stretch* are not mandatory for release.
    * Upon clicking the next button, users must be taken to the next step, unless this step is the last (Step 1 to Step 2 / last step to Completed Page)
    * There must be a back button at the bottom left section of the page
    * Upon clicking the back button, users must be taken to the previous step, unless this step is the first (Step 4 to Step 3 / Step 1 to Homepage)
- * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar) - *Stretch*
+ * **Stretch** - [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
    * There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level.
 
 ## Step-Specific Requirements
@@ -73,16 +73,16 @@ All requirements marked as *Stretch* are not mandatory for release.
  * The content of each Feature should be displayed on its own page. 
  * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes.
  * If a Feature involves displaying a list, each choice available must be expandable using the Reference Collapsible Description.
- * If a Feature involves displaying a list, each choice must be sorted in alphabetical order. - *Stretch*
+ * **Stretch** - If a Feature involves displaying a list, each choice must be sorted in alphabetical order. 
 
 ### Increase Spell Slots
  * The page must display the total number of spells slots gained (in other words, the total number of spell slots that the user should have overall)
  * The page must display the total amount for each spell slot currently gained.
- * The page must display the change in spell slots from the previous level. - *Stretch*
+ * **Stretch** - The page must display the change in spell slots from the previous level. 
 
 ### Learn Spells, Cantrips, Incantations
  * The Spell List for the Learn Spells, Cantrips and Incantations Step must list detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
- * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, [**##NOTE##** IS THIS CALLED SOMETHING SPECIFIC] there must be text displayed on the page instructing the user to do so and how. 
+ * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, there must be text displayed on the page instructing the user to do so. (i.e, "If desired, exchange one of your old spells for a new spell.")
  * Under the "Spell Level" header, all spells for the chosen level and class must be listed.
  * Spells must be sorted ascending by their spell level, then by alphabetical order, with the spell level sort taking precedence. 
 
