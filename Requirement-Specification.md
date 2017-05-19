@@ -43,7 +43,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 
 
 
-## [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
+## [Steps Overview](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) 
 
 ### Organization
 * Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Add Spells (for classes that use spells), Add Cantrips (for applicable classes - not generalized by DnD)
