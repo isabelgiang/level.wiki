@@ -95,6 +95,7 @@ All requirements marked as **Stretch** are not mandatory for release.
  ### Add Cantrips
 
  * Same requirements as "Add Spells" Feature
+ * This page must only be displayed when a character gained a new cantrip, as specified by the Dungeons & Dragons handbook.
  
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
