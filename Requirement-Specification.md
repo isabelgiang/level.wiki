@@ -1,5 +1,10 @@
 All requirements marked as **Stretch** are not mandatory for release.
 
+## General Requirements
+* Version 1.0 of Level will support the Fighter class. 
+* Version 1.1 of Level will support the Fighter, Bard and Druid classes
+* **Stretch** - Level will support all 20 Dungeons & Dragons 5th edition classes.
+
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 * The homepage must display the text "Level" in the top center of the homepage. 
 * The homepage must display the text "Updating D&D 5e Characters Made Easy" below the text "Level" at the top center of the page. 
@@ -41,8 +46,8 @@ All requirements marked as **Stretch** are not mandatory for release.
 ## [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
 
 ### Organization
-* Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Learn Spells, Cantrips, Incantations (for classes that use spells)
-* If a Step is not applicable for the class in question, it must not be displayed in the Step level-up ordering (i.e, class, like Fighter, is not a spell user, so Increase Spell Slots and Learn Spells, Cantrips and Incantations should not be displayed) 
+* Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Add Spells (for classes that use spells)
+* If a Step is not applicable for the class in question, it must not be displayed in the Step level-up ordering (i.e, class, like Fighter, is not a spell user, so Increase Spell Slots and Add Spells and Add Cantrips should not be displayed) 
 
 ### General Design
  * [Subheaders](https://github.com/I461-Bridge/Level/wiki/Design-Specification#subheaders)
@@ -80,13 +85,19 @@ All requirements marked as **Stretch** are not mandatory for release.
  * The page must display the total amount for each spell slot currently gained.
  * **Stretch** - The page must display the change in spell slots from the previous level. 
 
-### Learn Spells, Cantrips, Incantations
- * The Spell List for the Learn Spells, Cantrips and Incantations Step must list detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
+### Add Spells
+
+ * The page must only display the spells that correspond with the spell slots available for the user's class and level (i.e, User has Level 6 Spell Slots, only spells up to Level 6 are displayed)
  * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, there must be text displayed on the page instructing the user to do so. (i.e, "If desired, exchange one of your old spells for a new spell.")
- * Under the "Spell Level" header, all spells for the chosen level and class must be listed.
- * Spells must be sorted ascending by their spell level, then by alphabetical order, with the spell level sort taking precedence. 
+ * Spells are categorized by spell level and are displayed under corresponding spell level categories. (i.e, Level 3 Spells: <spell 1>, <spell 2>, <spell 3>)
+ * **Stretch** - Clicking on a spell name will display detailed effects, properties, constraints displayed in the Reference Collapsible Description; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
+
+ ### Add Cantrips
+
+ * Same requirements as "Add Spells" Feature
+ 
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 * The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”)
 * When the back button is clicked, the user must be able to return to the previous page, which should be the last Step in the level-up process for that specific class-level configuration. 
-* When the "Level-Up" button is clicked, the application must change from the current page to the home page, and the application must be returned to its default state. 
+* When the "Level Up Again" button is clicked, the application must change from the current page to the home page, and the application must be returned to its default state. 
