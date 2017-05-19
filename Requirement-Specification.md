@@ -46,7 +46,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 ## [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
 
 ### Organization
-* Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Add Spells (for classes that use spells)
+* Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Add Spells (for classes that use spells), Add Cantrips (for applicable classes - not generalized by DnD)
 * If a Step is not applicable for the class in question, it must not be displayed in the Step level-up ordering (i.e, class, like Fighter, is not a spell user, so Increase Spell Slots and Add Spells and Add Cantrips should not be displayed) 
 
 ### General Design
@@ -89,14 +89,15 @@ All requirements marked as **Stretch** are not mandatory for release.
 
  * The page must only display the spells that correspond with the spell slots available for the user's class and level (i.e, User has Level 6 Spell Slots, only spells up to Level 6 are displayed)
  * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, there must be text displayed on the page instructing the user to do so. (i.e, "If desired, exchange one of your old spells for a new spell.")
- * Spells are categorized by spell level and are displayed under corresponding spell level categories. (i.e, Level 3 Spells: <spell 1>, <spell 2>, <spell 3>)
+ * Spells are categorized by spell level and are displayed under corresponding spell level categories. (i.e, Spell Level 3 Spells: <spell 1>, <spell 2>, <spell 3>)
  * **Stretch** - Clicking on a spell name will display detailed effects, properties, constraints displayed in the Reference Collapsible Description; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
 
  ### Add Cantrips
 
- * Same requirements as "Add Spells" Feature
+ * The page must only display cantrips that correspond with the user's chosen level and class
+ * Cantrips are categorized based on character level and should be displayed under corresponding character level categories (i.e, Character Level 3: <cantrip 1>, <cantrip 2>, <cantrip 3>)
  * This page must only be displayed when a character gained a new cantrip, as specified by the Dungeons & Dragons handbook.
- 
+  * **Stretch** - Clicking on a cantrip name will display detailed effects, properties, constraints displayed in the Reference Collapsible Description; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 * The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”)
