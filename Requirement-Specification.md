@@ -5,24 +5,27 @@
 * The homepage's "Go button" must change the displayed page to the next page of the application (Step 1 of the level-up process for the given class and level) upon being clicked. 
 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.Users must be able to click anywhere on the input form in order to be able to provide input (ex: text box, drop-down menu) 
-* Users must be able to deselect the class for their search query in the drop-down menu for class selection, and have visual indication that this has been completed.
+* Users must be able to find and select the class for their search query in the drop-down menu for class selection.
+* The drop-down menu for class selection must display the selected class in its text. 
+* Users must be able to change their class selection to another class.
+* Users must be able to click anywhere on the input form in order to be able to provide input. 
 * Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Bard, Druid, Fighter)
 * The dropdown menu for class selection must be placed in the mid-center of the page above the dropdown menu for level selection.
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a class.
-* As a default state when initially opening the Level application, the text "Select Option" will be displayed in the dropdown menu's text as a placeholder. 
+* As a default state when initially opening the Level application, the text "Select Class" will be displayed in the dropdown menu's text as a placeholder. 
 
 
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select a level from 1 - 20 for their search query in the drop-down menu for levels, and have visual indication that this has been completed.* Users must be able to deselect the level for their search query.
-* Users must be able to deselect the level for their search query in the drop-down menu for levels, and have visual indication that this has been completed.
+* Users must be able to find and select a level from 1 - 20 for their search query in the drop-down menu for levels.
+* The drop-down menu for class selection must display the selected level in its text. 
+* Users must be able to change their level selection to another class.
 * Available levels must be sorted in ascending order in the drop-down menu for levels. (i.e, 1, 2, 3, 4, 5, ... 20)
 * The dropdown menu for level selection must be placed in the mid-center of the page below the dropdown menu for class selection.
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a level.
-* As a default state when initially opening the Level application, the text "Select Option" will be displayed in the dropdown menu's text as a placeholder.
+* As a default state when initially opening the Level application, the text "Select Level" will be displayed in the dropdown menu's text as a placeholder.
 
 ### Go Button
-* Users must only be able to navigate to the a new page if a class or level has been selected in the drop-down menu (if there is a class or level displayed in the text of dropdown menu).
+* Users must only be able to navigate to the a new page if a class and level has been selected in the drop-down menu (if there is a class and level displayed in the text of dropdown menu).
 * The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. 
 
 ## [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
@@ -32,7 +35,7 @@
 
 
 
-## [Steps Overview](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1)
+## [Steps](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) Overview
 
 ### Organization
 * Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Learn Spells, Cantrips, Incantations (for classes that use spells)
