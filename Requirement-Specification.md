@@ -1,3 +1,5 @@
+All requirements marked as *Stretch* are not mandatory for release.
+
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
 * The homepage must display the text "Level" in the top center of the homepage. 
 * The homepage must display the text "Updating D&D 5e Characters Made Easy" below the text "Level" at the top center of the page. 
@@ -27,8 +29,9 @@
 ### Go Button
 * Users must only be able to navigate to the a new page if a class and level has been selected in the drop-down menu (if there is a class and level displayed in the text of dropdown menu).
 * The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. 
+* The homepage's "Go button" should be disabled if both a class and level have not been selected.
 
-## [Reference Pop-Up Window](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
+## [Reference Collapsible Description](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
 * The window must open when the user clicks text that is colored green on any "Step" page in the Level application.
 * The only text that will be colored green are spell names and Feature names.
 * The window must display a description based on the text that is clicked on that is a definition about that text which corresponds with definitions provided by the Dungeons & Dragons 5th Edition handbook for that text. (i.e, green text is "Invisibility", displayed description is "A creature you touch becomes invisible until the spell ends. Anything the target is wearing or carrying is invisible as long as it is on the target’s person. The spell ends for a target that attacks or casts a spell.")
@@ -51,7 +54,7 @@
    * Upon clicking the next button, users must be taken to the next step, unless this step is the last (Step 1 to Step 2 / last step to Completed Page)
    * There must be a back button at the bottom left section of the page
    * Upon clicking the back button, users must be taken to the previous step, unless this step is the first (Step 4 to Step 3 / Step 1 to Homepage)
- * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar)
+ * [Progress Bar](https://github.com/I461-Bridge/Level/wiki/Design-Specification#progress-bar) - *Stretch*
    * There must be a progress bar at the bottom of the page, filled to A/B, where A is the current step number, and B is the calculated number of steps this process includes for this specific Class and Level.
 
 ## Step-Specific Requirements
@@ -65,27 +68,23 @@
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
  * The page must display instructions directing the user to change their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
  * The Proficiency Step page must not display for at levels that are not Level 5, Level 9, Level 13 and Level 17. 
-### Features
- * Each Feature must have its own Step, which must be indicated by each Feature being displayed on its own page. 
- * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes.
- * If a Feature has functions that are separate (in the sense that their functionality is not related to or dependent on each other), this separation will be visually indicated by breaking up the container that hods the feature into multiple Steps.
- * If a Feature involves displaying a list, each choice available must be expandable using the Reference Pop-Up Window.
- * If a Feature involves displaying a list, each choice must be shown as a bullet point to avoid implying to the user that they must select choices on Level's interface.
- * If a Feature involves displaying a list, each choice must be sorted in alphabetical order.
 
-### Magic 
-* All Spell Steps must show their Spell Save Difficulty Class and their Spell Attack Modifier at the top of the page.
+### Features
+ * The content of each Feature should be displayed on its own page. 
+ * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes.
+ * If a Feature involves displaying a list, each choice available must be expandable using the Reference Collapsible Description.
+ * If a Feature involves displaying a list, each choice must be sorted in alphabetical order. - *Stretch*
 
 ### Increase Spell Slots
- * The page must display the number of spell slots that have been gained, and the cumulative total number of spells slots gained (in other words, the total number of spell slots that the user should have overall)
+ * The page must display the total number of spells slots gained (in other words, the total number of spell slots that the user should have overall)
+ * The page must display the total amount for each spell slot currently gained.
+ * The page must display the change in spell slots from the previous level. - *Stretch*
 
 ### Learn Spells, Cantrips, Incantations
  * The Spell List for the Learn Spells, Cantrips and Incantations Step must list detailed effect, properties, constraints; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
  * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, [**##NOTE##** IS THIS CALLED SOMETHING SPECIFIC] there must be text displayed on the page instructing the user to do so and how. 
  * Under the "Spell Level" header, all spells for the chosen level and class must be listed.
  * Spells must be sorted ascending by their spell level, then by alphabetical order, with the spell level sort taking precedence. 
-
-
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 * The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”)
