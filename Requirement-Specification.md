@@ -84,6 +84,7 @@ All requirements marked as **Stretch** are not mandatory for release.
  * The page must display the total number of spells slots gained (in other words, the total number of spell slots that the user should have overall)
  * The page must display the total amount for each spell slot currently gained.
  * **Stretch** - The page must display the change in spell slots from the previous level. 
+ * **Stretch** - Add description of spell slots so users can understand what spell slots are
 
 ### Add Spells
 
