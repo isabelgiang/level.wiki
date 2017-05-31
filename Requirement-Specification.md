@@ -12,10 +12,10 @@ All requirements marked as **Stretch** are not mandatory for release.
 * The homepage's "Go button" must change the displayed page to the next page of the application (Step 1 of the level-up process for the given class and level) upon being clicked. 
 
 ### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
-* Users must be able to find and select the class for their search query in the drop-down menu for class selection.
-* The drop-down menu for class selection must display the selected class in its text. 
-* Users must be able to change their class selection to another class.
-* Users must be able to click anywhere on the input form in order to be able to provide input. 
+* Users must be able to find and select the class for their search query in the drop-down menu for class selection. `complete`
+* The drop-down menu for class selection must display the selected class in its text. `complete`
+* Users must be able to change their class selection to another class. `complete`
+* Users must be able to click anywhere on the input form in order to be able to provide input. `complete`
 * Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Bard, Druid, Fighter)
 * The dropdown menu for class selection must be placed in the mid-center of the page above the dropdown menu for level selection.
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a class.
