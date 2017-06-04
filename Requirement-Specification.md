@@ -36,7 +36,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 * The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. 
 * The homepage's "Go button" should be disabled if both a class and level have not been selected. `complete`
 
-## [Reference Collapsible Description](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window)
+## [Reference Collapsible Description](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window) `COMPLETE`
 * The window must open when the user clicks text that is colored green on any "Step" page in the Level application. `complete`
 * The only text that will be colored green are spell names and Feature names. `complete`
 * The window must display a description based on the text that is clicked on that is a definition about that text which corresponds with definitions provided by the Dungeons & Dragons 5th Edition handbook for that text. (i.e, green text is "Invisibility", displayed description is "A creature you touch becomes invisible until the spell ends. Anything the target is wearing or carrying is invisible as long as it is on the target’s person. The spell ends for a target that attacks or casts a spell.") `complete`
@@ -45,7 +45,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 
 ## [Steps Overview](https://github.com/I461-Bridge/Level/wiki/Design-Specification#step-1) 
 
-### Organization
+### Organization `COMPLETE`
 * Steps must follow a predefined ordering as follows: [Increase Hit Points](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#increase-hit-points), Increase [Proficiency](https://github.com/I461-Bridge/Level/wiki/Requirement-Specification#proficiency) (every four levels, with the proficiency bonus increasing by one each time it is displayed), Choose Features, Increase Spell Slots (for classes that use spells), Add Spells (for classes that use spells), Add Cantrips (for applicable classes - not generalized by DnD) `complete`
 * If a Step is not applicable for the class in question, it must not be displayed in the Step level-up ordering (i.e, class, like Fighter, is not a spell user, so Increase Spell Slots and Add Spells and Add Cantrips should not be displayed) `complete`
 
