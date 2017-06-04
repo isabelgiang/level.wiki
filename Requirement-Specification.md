@@ -5,7 +5,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 * Version 1.1 of Level will support the Fighter, Bard and Druid classes `complete`
 * **Stretch** - Level will support all 20 Dungeons & Dragons 5th edition classes.
 
-## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
+## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage) `COMPLETE`
 * The homepage must display the text "Level" in the top center of the homepage. `complete` 
 * The homepage must display the text "Updating D&D 5e Characters Made Easy" below the text "Level" at the top center of the page. `complete` 
 * The homepage must have two dropdown menus which represent the interaction through which users can select classes and select levels.  `complete`
