@@ -11,7 +11,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 * The homepage must have two dropdown menus which represent the interaction through which users can select classes and select levels.  `complete`
 * The homepage's "Go button" must change the displayed page to the next page of the application (Step 1 of the level-up process for the given class and level) upon being clicked. `complete`
 
-### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
+### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection) `COMPLETE`
 * Users must be able to find and select the class for their search query in the drop-down menu for class selection. `complete`
 * The drop-down menu for class selection must display the selected class in its text. `complete`
 * Users must be able to change their class selection to another class. `complete`
@@ -22,18 +22,18 @@ All requirements marked as **Stretch** are not mandatory for release.
 * As a default state when initially opening the Level application, the text "Select Class" will be displayed in the dropdown menu's text as a placeholder. `complete` 
 
 
-### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
+### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection) `COMPLETE`
 * Users must be able to find and select a level from 1 - 20 for their search query in the drop-down menu for levels. `complete`
 * The drop-down menu for class selection must display the selected level in its text. `complete`
 * Users must be able to change their level selection to another level. `complete`
 * Available levels must be sorted in ascending order in the drop-down menu for levels. (i.e, 1, 2, 3, 4, 5, ... 20) `complete`
-* The dropdown menu for level selection must be placed in the mid-center of the page below the dropdown menu for class selection. 
+* The dropdown menu for level selection must be placed in the mid-center of the page below the dropdown menu for class selection. `complete`
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a level. `complete`
-* As a default state when initially opening the Level application, the text "Select Level" will be displayed in the dropdown menu's text as a placeholder.
+* As a default state when initially opening the Level application, the text "Select Level" will be displayed in the dropdown menu's text as a placeholder. `complete`
 
 ### Go Button
 * Users must only be able to navigate to the a new page if a class and level has been selected in the drop-down menu (if there is a class and level displayed in the text of dropdown menu). `complete`
-* The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. 
+* The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. `complete`
 * The homepage's "Go button" should be disabled if both a class and level have not been selected. `complete`
 
 ## [Reference Collapsible Description](https://github.com/I461-Bridge/Level/wiki/Design-Specification#reference-pop-up-window) `COMPLETE`
