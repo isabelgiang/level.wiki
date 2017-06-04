@@ -31,7 +31,7 @@ All requirements marked as **Stretch** are not mandatory for release.
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a level. `complete`
 * As a default state when initially opening the Level application, the text "Select Level" will be displayed in the dropdown menu's text as a placeholder. `complete`
 
-### Go Button
+### Go Button `COMPLETE`
 * Users must only be able to navigate to the a new page if a class and level has been selected in the drop-down menu (if there is a class and level displayed in the text of dropdown menu). `complete`
 * The homepage's "Go button" must be placed below the two dropdown menus in the bottom center of the page. `complete`
 * The homepage's "Go button" should be disabled if both a class and level have not been selected. `complete`
