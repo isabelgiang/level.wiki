@@ -100,7 +100,7 @@ All requirements marked as **Stretch** are not mandatory for release.
  * This page must only be displayed when a character gained a new cantrip, as specified by the Dungeons & Dragons handbook. `complete`
   * **Stretch** - Clicking on a cantrip name will display detailed effects, properties, constraints displayed in the Reference Collapsible Description; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
 
-## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
-* The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”)
+## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end) `FINISHED`
+* The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”) `complete`
 * When the back button is clicked, the user must be able to return to the previous page, which should be the last Step in the level-up process for that specific class-level configuration. `complete`
 * When the "Level Up Again" button is clicked, the application must change from the current page to the home page, and the application must be returned to its default state. `complete`
