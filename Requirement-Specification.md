@@ -6,8 +6,8 @@ All requirements marked as **Stretch** are not mandatory for release.
 * **Stretch** - Level will support all 20 Dungeons & Dragons 5th edition classes.
 
 ## [Homepage](https://github.com/I461-Bridge/Level/wiki/Design-Specification#homepage)
-* The homepage must display the text "Level" in the top center of the homepage. 
-* The homepage must display the text "Updating D&D 5e Characters Made Easy" below the text "Level" at the top center of the page. 
+* The homepage must display the text "Level" in the top center of the homepage. `complete` 
+* The homepage must display the text "Updating D&D 5e Characters Made Easy" below the text "Level" at the top center of the page. `complete` 
 * The homepage must have two dropdown menus which represent the interaction through which users can select classes and select levels.  `complete`
 * The homepage's "Go button" must change the displayed page to the next page of the application (Step 1 of the level-up process for the given class and level) upon being clicked. `complete`
 
