@@ -75,14 +75,14 @@ All requirements marked as **Stretch** are not mandatory for release.
  * The Proficiency Step page must not display for at levels that are not Level 5, Level 9, Level 13 and Level 17. 
 
 ### Features
- * The content of each Feature should be displayed on its own page. 
- * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes.
- * If a Feature involves displaying a list, each choice available must be expandable using the Reference Collapsible Description.
+ * The content of each Feature should be displayed on its own page. `complete`
+ * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes. `complete`
+ * If a Feature involves displaying a list, each choice available must be expandable using the Reference Collapsible Description. `complete`
  * **Stretch** - If a Feature involves displaying a list, each choice must be sorted in alphabetical order. 
 
 ### Increase Spell Slots
- * The page must display the total number of spells slots gained (in other words, the total number of spell slots that the user should have overall)
- * The page must display the total amount for each spell slot currently gained.
+ * The page must display the total number of spells slots gained (in other words, the total number of spell slots that the user should have overall) `complete`
+ * The page must display the total amount for each spell slot currently gained. `complete`
  * **Stretch** - The page must display the change in spell slots from the previous level. 
  * **Stretch** - Add description of spell slots so users can understand what spell slots are
 
