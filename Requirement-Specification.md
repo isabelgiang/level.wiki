@@ -70,30 +70,30 @@ All requirements marked as **Stretch** are not mandatory for release.
  * The page must display an image of the correct dice type for their character class.
    (Fighter: illustration of a 10-sided dice)
 
-### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5)
- * The page must display instructions directing the user to change their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels).
- * The Proficiency Step page must not display for at levels that are not Level 5, Level 9, Level 13 and Level 17. 
+### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5) `COMPLETE`
+ * The page must display instructions directing the user to change their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels). `complete`
+ * The Proficiency Step page must not display for at levels that are not Level 5, Level 9, Level 13 and Level 17. `complete`
 
-### Features
+### Features `COMPLETE`
  * The content of each Feature should be displayed on its own page. `complete`
  * The application must only load Steps that display features for the user's selected Level & Class, and the features for no other Levels and/or Classes. `complete`
  * If a Feature involves displaying a list, each choice available must be expandable using the Reference Collapsible Description. `complete`
  * **Stretch** - If a Feature involves displaying a list, each choice must be sorted in alphabetical order. 
 
-### Increase Spell Slots
+### Increase Spell Slots `COMPLETE`
  * The page must display the total number of spells slots gained (in other words, the total number of spell slots that the user should have overall) `complete`
  * The page must display the total amount for each spell slot currently gained. `complete`
  * **Stretch** - The page must display the change in spell slots from the previous level. 
  * **Stretch** - Add description of spell slots so users can understand what spell slots are
 
-### Add Spells
+### Add Spells `COMPLETE`
 
  * The page must only display the spells that correspond with the spell slots available for the user's class and level (i.e, User has Level 6 Spell Slots, only spells up to Level 6 are displayed) `complete`
  * If, for the user's chosen Level and Class, a Feature for replacing one of their previous spells is available, there must be text displayed on the page instructing the user to do so. (i.e, "If desired, exchange one of your old spells for a new spell.") `complete`
  * Spells are categorized by spell level and are displayed under corresponding spell level categories. (i.e, Spell Level 3 Spells: <spell 1>, <spell 2>, <spell 3>) `complete`
  * **Stretch** - Clicking on a spell name will display detailed effects, properties, constraints displayed in the Reference Collapsible Description; all relevant and correct information as specified in the Handbook (also verifiable with Roll20)
 
- ### Add Cantrips
+ ### Add Cantrips `COMPLETE`
 
  * The page must only display cantrips that correspond with the user's chosen level and class `complete`
  * Cantrips are categorized based on character level and should be displayed under corresponding character level categories (i.e, Character Level 3: <cantrip 1>, <cantrip 2>, <cantrip 3>) `complete`
