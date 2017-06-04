@@ -17,9 +17,9 @@ All requirements marked as **Stretch** are not mandatory for release.
 * Users must be able to change their class selection to another class. `complete`
 * Users must be able to click anywhere on the input form in order to be able to provide input. `complete`
 * Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Bard, Druid, Fighter) 
-* The dropdown menu for class selection must be placed in the mid-center of the page above the dropdown menu for level selection. 
+* The dropdown menu for class selection must be placed in the mid-center of the page above the dropdown menu for level selection. `complete`
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a class. `complete`
-* As a default state when initially opening the Level application, the text "Select Class" will be displayed in the dropdown menu's text as a placeholder. 
+* As a default state when initially opening the Level application, the text "Select Class" will be displayed in the dropdown menu's text as a placeholder. `complete` 
 
 
 ### [Level Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection)
