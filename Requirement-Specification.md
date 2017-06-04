@@ -11,12 +11,12 @@ All requirements marked as **Stretch** are not mandatory for release.
 * The homepage must have two dropdown menus which represent the interaction through which users can select classes and select levels.  `complete`
 * The homepage's "Go button" must change the displayed page to the next page of the application (Step 1 of the level-up process for the given class and level) upon being clicked. `complete`
 
-### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection) `COMPLETE`
+### [Class Selection](https://github.com/I461-Bridge/Level/wiki/Design-Specification#class-and-level-selection) 
 * Users must be able to find and select the class for their search query in the drop-down menu for class selection. `complete`
 * The drop-down menu for class selection must display the selected class in its text. `complete`
 * Users must be able to change their class selection to another class. `complete`
 * Users must be able to click anywhere on the input form in order to be able to provide input. `complete`
-* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Bard, Druid, Fighter) 
+* Available classes must be sorted in increasing alphabetical order in the drop-down menu for class selection. (i.e, Bard, Druid, Fighter) `incomplete :(`
 * The dropdown menu for class selection must be placed in the mid-center of the page above the dropdown menu for level selection. `complete`
 * User must be able to click anywhere on the dropdown menu in order to open the dropdown menu and select a class. `complete`
 * As a default state when initially opening the Level application, the text "Select Class" will be displayed in the dropdown menu's text as a placeholder. `complete` 
@@ -68,7 +68,7 @@ All requirements marked as **Stretch** are not mandatory for release.
  * The page must display text that represent instructions on how to calculate Hit Points using a Hit Die and the constitution modifier (i.e, Fighter, Step 1: roll a 1d10, then add your character’s constitution modifier) `complete`
  * The page must display instructions that correspond with the appropriate Hit Point instructions the class and level that the user selected, and no other class. `complete`
  * The page must display an image of the correct dice type for their character class.
-   (Fighter: illustration of a 10-sided dice)
+   (Fighter: illustration of a 10-sided dice) `incomplete :'(`
 
 ### [Proficiency](https://github.com/I461-Bridge/Level/wiki/Design-Specification#figure-5) `COMPLETE`
  * The page must display instructions directing the user to change their proficiency to +3 at Level 5, +4 at Level 9, +5 at Level 13, and +6 at Level 17 (cumulatively increasing the added proficiency bonus by 1 for every four levels). `complete`
