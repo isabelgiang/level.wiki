@@ -102,5 +102,5 @@ All requirements marked as **Stretch** are not mandatory for release.
 
 ## [Completed Page](https://github.com/I461-Bridge/Level/wiki/Design-Specification#end)
 * The page must display the text "Congratulations! You are now a Level {level} {class}!" with {class} representing the class that the user selected and {level} representing the level that the user selected. (i.e, “Congratulations! You are now a Level 5 Wizard”)
-* When the back button is clicked, the user must be able to return to the previous page, which should be the last Step in the level-up process for that specific class-level configuration. 
-* When the "Level Up Again" button is clicked, the application must change from the current page to the home page, and the application must be returned to its default state. 
+* When the back button is clicked, the user must be able to return to the previous page, which should be the last Step in the level-up process for that specific class-level configuration. `complete`
+* When the "Level Up Again" button is clicked, the application must change from the current page to the home page, and the application must be returned to its default state. `complete`
